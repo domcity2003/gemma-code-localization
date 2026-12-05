@@ -1,10 +1,25 @@
-# Gemma code localization: an agent and an audit of its code graphs
+# Gemma code localization
 
-I built an offline coding agent on Gemma 4 (31B) that fixes GitHub issues in fastapi, rich, requests and httpx, and then asked a narrower question about the tools it was given: **do the provided call graphs and node embeddings help find the code a fix must change?** For the graph signals I tested (about a dozen), the answer was no. A 33M-parameter text embedder on CPU did more than all of them together.
+When a coding agent gets a GitHub issue, its first job is to find the files worth opening. I compared plain-text retrieval, a small CPU text embedder and the benchmark’s call graphs across 129 issues from four Python projects.
 
-The audit produced a small labelled resource, **G4Loc**: file- and function-level gold labels for all 129 tasks, with a scorer and baselines.
+**Text retrieval delivered the largest gain.** In the held-out study, adding bge-small to BM25 raised file Hit@5 from 68.5% to 82.3% (95% CI for the gain: 6 to 22 percentage points). Adding any tested graph signal to that text baseline moved Hit@5 by −1.6 to +0.8 percentage points. The study measured localization. The patch solve-rate impact of the stronger retrieval remains untested.
 
-## What I found
+[Run the offline scorer](#try-the-scorer) · [Inspect the benchmark table](results/main_table.csv) · [Read the graph audit](#why-the-graph-tools-fall-short)
+
+![File and function Hit@5 by retrieval method, with 95% bootstrap intervals](results/fig1_hit5.png)
+
+## Try the scorer
+
+From the repo root, score two sets of checked-in predictions with Python. The demo uses the standard library and needs no network, model download or benchmark inputs.
+
+```bash
+python release/g4loc_score.py release/gold.json release/predictions_bm25.json
+python release/g4loc_score.py release/gold.json release/predictions_bm25_bge.json
+```
+
+In the `file all` row, the two prediction files score **0.685** and **0.815** on Hit@5 across 124 eligible tasks. The table below reports the held-out study result of **0.823** for the hybrid method.
+
+## Benchmark results
 
 No graph or provided-embedding signal significantly beats BM25 on the issue text. About a dozen retrieval signals were fused with BM25 and held out by repository (fusion weights tuned on the other repositories). Added on top of BM25 plus a text embedder, every graph signal moved file Hit@5 by between -1.6 and +0.8 points.
 
@@ -21,9 +36,7 @@ The text embedder is what mattered: BM25 plus bge-small lifts file Hit@5 from 0.
 | **BM25 + bge-small** | 0.65 | 0.82 | 0.42 | 0.52 |
 | BM25 + bge + PageRank | 0.64 | 0.83 | 0.42 | 0.52 |
 
-File level n = 124 tasks, function level n = 114. All fused rows use held-out weights. Full table: `results/main_table.csv`; paired comparisons: `results/paired_vs_bm25.csv`, `results/paired_vs_bge.csv`.
-
-![Hit@5 with 95% intervals](results/fig1_hit5.png)
+File level n = 124 tasks, function level n = 114. All fused rows use held-out weights. See the [full table](results/main_table.csv) and the paired comparisons against [BM25](results/paired_vs_bm25.csv) and [BM25 plus bge](results/paired_vs_bge.csv).
 
 ### Why the graph tools fall short
 
@@ -88,7 +101,7 @@ agent/           run1_agent_eval.csv from the local A/B harness
 `release/gold.json` has one record per task: the files the reference patch touches, the graph nodes the fix edits, and for each node a rule: `removed` (contains a line the patch removes or edits) or `context` (pure insertion; the node brackets the inserted lines). I hand-checked 30 tasks (29 judged): node precision is 84% (60 of 71), with every `removed` label right (50 of 50) and only 10 of 21 `context` labels right. Use `--strict` to keep only `removed` labels; conclusions hold there (97 tasks).
 
 ```bash
-python release/g4loc_score.py release/gold.json release/predictions_bm25_bge.json [--strict]
+python release/g4loc_score.py release/gold.json release/predictions_bm25_bge.json --strict
 ```
 
 ## Running the study
