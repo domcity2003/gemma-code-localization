@@ -1,0 +1,232 @@
+{
+ "chosen_w": {
+  "emb_sym": {
+   "fastapi|node": 16.0,
+   "httpx|node": 2.0,
+   "requests|node": 2.0,
+   "rich|node": 1.0,
+   "fastapi|file": 16.0,
+   "httpx|file": 2.0,
+   "requests|file": 2.0,
+   "rich|file": 0.5
+  },
+  "emb_prf_3": {
+   "fastapi|node": 0.1,
+   "httpx|node": 0.5,
+   "requests|node": 0.5,
+   "rich|node": 0.5,
+   "fastapi|file": 0.5,
+   "httpx|file": 0.5,
+   "requests|file": 0.5,
+   "rich|file": 0.5
+  },
+  "emb_prf_5": {
+   "fastapi|node": 0.5,
+   "httpx|node": 0.5,
+   "requests|node": 0.5,
+   "rich|node": 1.0,
+   "fastapi|file": 2.0,
+   "httpx|file": 0.25,
+   "requests|file": 0.25,
+   "rich|file": 0.5
+  },
+  "emb_prf_10": {
+   "fastapi|node": 0.1,
+   "httpx|node": 0.1,
+   "requests|node": 0.1,
+   "rich|node": 0.25,
+   "fastapi|file": 4.0,
+   "httpx|file": 4.0,
+   "requests|file": 4.0,
+   "rich|file": 0.5
+  },
+  "ppr_3": {
+   "fastapi|node": 0.1,
+   "httpx|node": 0.0,
+   "requests|node": 0.0,
+   "rich|node": 0.0,
+   "fastapi|file": 8.0,
+   "httpx|file": 4.0,
+   "requests|file": 4.0,
+   "rich|file": 4.0
+  },
+  "ppr_5": {
+   "fastapi|node": 0.1,
+   "httpx|node": 0.0,
+   "requests|node": 0.0,
+   "rich|node": 0.0,
+   "fastapi|file": 2.0,
+   "httpx|file": 2.0,
+   "requests|file": 4.0,
+   "rich|file": 0.25
+  },
+  "ppr_10": {
+   "fastapi|node": 0.1,
+   "httpx|node": 0.1,
+   "requests|node": 0.1,
+   "rich|node": 0.1,
+   "fastapi|file": 16.0,
+   "httpx|file": 2.0,
+   "requests|file": 2.0,
+   "rich|file": 0.1
+  },
+  "ppr_sym": {
+   "fastapi|node": 0.25,
+   "httpx|node": 0.25,
+   "requests|node": 0.25,
+   "rich|node": 0.1,
+   "fastapi|file": 1.0,
+   "httpx|file": 0.25,
+   "requests|file": 0.25,
+   "rich|file": 0.25
+  },
+  "symbol": {
+   "fastapi|node": 1.0,
+   "httpx|node": 0.1,
+   "requests|node": 0.1,
+   "rich|node": 0.1,
+   "fastapi|file": 0.5,
+   "httpx|file": 0.1,
+   "requests|file": 0.1,
+   "rich|file": 0.1
+  },
+  "degree": {
+   "fastapi|node": 0.0,
+   "httpx|node": 0.0,
+   "requests|node": 0.0,
+   "rich|node": 0.0,
+   "fastapi|file": 0.25,
+   "httpx|file": 0.1,
+   "requests|file": 0.1,
+   "rich|file": 0.1
+  },
+  "dense_bge": {
+   "fastapi|node": 2.0,
+   "httpx|node": 2.0,
+   "requests|node": 2.0,
+   "rich|node": 2.0,
+   "fastapi|file": 4.0,
+   "httpx|file": 2.0,
+   "requests|file": 2.0,
+   "rich|file": 2.0
+  },
+  "dense_minilm": {
+   "fastapi|node": 2.0,
+   "httpx|node": 2.0,
+   "requests|node": 2.0,
+   "rich|node": 2.0,
+   "fastapi|file": 4.0,
+   "httpx|file": 4.0,
+   "requests|file": 4.0,
+   "rich|file": 2.0
+  },
+  "embc_prf_3": {
+   "fastapi|node": 0.5,
+   "httpx|node": 0.1,
+   "requests|node": 0.1,
+   "rich|node": 0.1,
+   "fastapi|file": 0.1,
+   "httpx|file": 0.1,
+   "requests|file": 0.1,
+   "rich|file": 0.5
+  },
+  "embc_sym": {
+   "fastapi|node": 16.0,
+   "httpx|node": 0.25,
+   "requests|node": 0.25,
+   "rich|node": 0.25,
+   "fastapi|file": 16.0,
+   "httpx|file": 2.0,
+   "requests|file": 2.0,
+   "rich|file": 0.5
+  },
+  "dense_bge+ppr_10": {
+   "fastapi|node": 0.0,
+   "fastapi|file": 0.5,
+   "httpx|node": 0.0,
+   "httpx|file": 0.0,
+   "requests|node": 0.0,
+   "requests|file": 0.0,
+   "rich|node": 0.0,
+   "rich|file": 0.0
+  },
+  "dense_bge+ppr_bge_10": {
+   "fastapi|node": 0.0,
+   "fastapi|file": 0.5,
+   "httpx|node": 0.0,
+   "httpx|file": 0.0,
+   "requests|node": 0.0,
+   "requests|file": 0.0,
+   "rich|node": 0.0,
+   "rich|file": 0.0
+  },
+  "dense_bge+bge_prop": {
+   "fastapi|node": 0.1,
+   "fastapi|file": 0.25,
+   "httpx|node": 0.0,
+   "httpx|file": 0.5,
+   "requests|node": 0.0,
+   "requests|file": 0.5,
+   "rich|node": 0.5,
+   "rich|file": 4.0
+  },
+  "dense_bge+emb_prf_3": {
+   "fastapi|node": 1.0,
+   "fastapi|file": 1.0,
+   "httpx|node": 0.5,
+   "httpx|file": 0.5,
+   "requests|node": 0.5,
+   "requests|file": 0.5,
+   "rich|node": 0.5,
+   "rich|file": 1.0
+  },
+  "dense_bge+embc_prf_3": {
+   "fastapi|node": 0.25,
+   "fastapi|file": 0.25,
+   "httpx|node": 0.1,
+   "httpx|file": 0.25,
+   "requests|node": 0.1,
+   "requests|file": 0.25,
+   "rich|node": 0.1,
+   "rich|file": 0.1
+  },
+  "dense_bge+emb_prf_bge3": {
+   "fastapi|node": 0.1,
+   "fastapi|file": 0.0,
+   "httpx|node": 0.1,
+   "httpx|file": 4.0,
+   "requests|node": 0.1,
+   "requests|file": 0.1,
+   "rich|node": 0.1,
+   "rich|file": 4.0
+  },
+  "dense_bge+embc_prf_bge3": {
+   "fastapi|node": 0.0,
+   "fastapi|file": 0.1,
+   "httpx|node": 0.0,
+   "httpx|file": 1.0,
+   "requests|node": 1.0,
+   "requests|file": 1.0,
+   "rich|node": 0.0,
+   "rich|file": 4.0
+  }
+ },
+ "repos": [
+  "fastapi",
+  "httpx",
+  "requests",
+  "rich"
+ ],
+ "n_tasks": 129,
+ "wgrid": [
+  0.0,
+  0.1,
+  0.25,
+  0.5,
+  1.0,
+  2.0,
+  4.0,
+  8.0,
+  16.0
+ ]
+}

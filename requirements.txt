@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+networkx
+rank_bm25
+sentence-transformers
+matplotlib

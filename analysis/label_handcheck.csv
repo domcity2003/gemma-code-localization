@@ -1,0 +1,31 @@
+task,verdict,gold_nodes,wrong_nodes,missed_sync_functions,note
+fastapi_13207,exact,2,0,0,
+fastapi_14099,partial,4,2,0,FastAPI.openapi and routing._prepare_response_content are neighbours of newly inserted functions (context rule)
+fastapi_14258,exact,1,0,0,assert inserted at top of include_router
+fastapi_14297,exact,1,0,0,
+fastapi_14306,partial,7,2,0,HTTPException and _prepare_response_content are neighbours of inserted code (context rule); edited async serialize_response/app absent from graph
+fastapi_14356,exact,1,0,0,
+fastapi_14485,exact,2,0,0,
+fastapi_14512,exact,1,0,0,
+fastapi_14583,exact,2,0,0,
+fastapi_14605,partial,7,1,0,RequestValidationError.__init__ is neighbour of an inserted class (context rule)
+fastapi_14609,not_judged,121,,,121-node refactor; too large to judge by hand
+fastapi_14964,exact,1,0,0,
+fastapi_9425,exact,1,0,0,
+fastapi_9753,exact,1,0,0,
+httpx_3672,partial,13,4,0,NetworkStream.__repr__ and both HTTPParser.is_idle (sync and async package) are neighbours of inserted methods and ahttpx HTTPParser.__init__ is unsupported (all context rule); async twins in ahttpx absent from graph
+requests_7328,exact,1,0,0,
+requests_7427,exact,1,0,0,
+requests_7433,exact,1,0,0,
+requests_7502,exact,1,0,0,
+rich_2725,exact,1,0,0,
+rich_2943,exact,1,0,0,
+rich_3061,partial,9,1,0,Text.highlight_regex is neighbour of inserted extend_style (context rule)
+rich_3064,exact,1,0,0,
+rich_3130,exact,3,0,0,
+rich_3471,exact,1,0,0,
+rich_3480,partial,1,0,1,Text.append has the same edited line as Text.append_text and the tie went to append_text
+rich_3506,exact,1,0,0,
+rich_3894,exact,1,0,0,
+rich_3934,partial,2,1,0,LiveRender.set_renderable is neighbour of inserted property (context rule)
+rich_3938,exact,2,0,0,

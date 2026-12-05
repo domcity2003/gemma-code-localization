@@ -1,0 +1,7 @@
+This project builds on openly published work, and credit belongs to its authors.
+
+- The agent configuration compared in `agent\` starts from the Apache-2.0 "Budget-Fit" single-agent bundle by verracodeguacas. No code from it is copied here; the README lists only the settings I changed.
+- The local A/B evaluation harness is a fork of Zbigniew Kirchner's public notebook "Gemma 4 Agent: Run Your Agent Locally" (not included).
+- Failure statistics quoted from outside work (28% of runs ending with no patch; runs past 14 tool calls rarely succeeding) come from 692 runs published by Gluzdov.
+- The retrieval study uses BM25 (Robertson and Zaragoza, 2009), bge-small-en-v1.5 (BAAI) and all-MiniLM-L6-v2 (sentence-transformers), personalized PageRank (Haveliwala, 2002). Full references are in the README.
+- The call graphs, node embeddings and task texts the study audits belong to the benchmark's authors and are not redistributed. The labels in `release\` are derived from the public GitHub patches of fastapi, rich, requests and httpx.

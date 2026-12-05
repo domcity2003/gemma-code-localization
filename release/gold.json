@@ -1,0 +1,3882 @@
+{
+ "fastapi_15661": {
+  "repo": "fastapi",
+  "graph": "fastapi_ee22a4b8ca46dcce26c8c183afc4992a888d8be2",
+  "files": [
+   "scripts/prepare_release.py"
+  ],
+  "new_files": [
+   "scripts/prepare_release.py"
+  ],
+  "file_modules": {},
+  "gold_modules": [],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "fastapi_15588": {
+  "repo": "fastapi",
+  "graph": "fastapi_cb83b83dcf78eab4ea17d504db5abcda705fbdc4",
+  "files": [
+   "fastapi/sse.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/sse.py": "fastapi.sse"
+  },
+  "gold_modules": [
+   "fastapi.sse"
+  ],
+  "gold_nodes": [
+   "fastapi.sse._check_id_no_null"
+  ],
+  "gold_node_rule": {
+   "fastapi.sse._check_id_no_null": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_15589": {
+  "repo": "fastapi",
+  "graph": "fastapi_22b02e26f9e8c7e32bd8266e2b0ebe8bb3a0db2b",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.request_params_to_args"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.request_params_to_args": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_15030": {
+  "repo": "fastapi",
+  "graph": "fastapi_48d58ae3b6ef4ded5a4794618c00345667256d98",
+  "files": [
+   "docs_src/server_sent_events/tutorial001_py310.py",
+   "docs_src/server_sent_events/tutorial002_py310.py",
+   "docs_src/server_sent_events/tutorial003_py310.py",
+   "docs_src/server_sent_events/tutorial004_py310.py",
+   "docs_src/server_sent_events/tutorial005_py310.py",
+   "fastapi/openapi/utils.py",
+   "fastapi/responses.py",
+   "fastapi/routing.py",
+   "fastapi/sse.py"
+  ],
+  "new_files": [
+   "docs_src/server_sent_events/tutorial001_py310.py",
+   "docs_src/server_sent_events/tutorial002_py310.py",
+   "docs_src/server_sent_events/tutorial003_py310.py",
+   "docs_src/server_sent_events/tutorial004_py310.py",
+   "docs_src/server_sent_events/tutorial005_py310.py",
+   "fastapi/sse.py"
+  ],
+  "file_modules": {
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils",
+   "fastapi/responses.py": "fastapi.responses",
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.openapi.utils",
+   "fastapi.responses",
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.openapi.utils.get_openapi_path",
+   "fastapi.routing.APIRoute.__init__",
+   "fastapi.routing._serialize_item",
+   "fastapi.routing.get_request_handler"
+  ],
+  "gold_node_rule": {
+   "fastapi.routing.get_request_handler": "removed",
+   "fastapi.routing._serialize_item": "removed",
+   "fastapi.routing.APIRoute.__init__": "removed",
+   "fastapi.openapi.utils.get_openapi_path": "context"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.routing.APIRoute.__init__"
+  ]
+ },
+ "fastapi_14962": {
+  "repo": "fastapi",
+  "graph": "fastapi_1e78a36b7310003f0ff634627d8a7bc53c6ccdee",
+  "files": [
+   "docs_src/custom_response/tutorial010_py310.py",
+   "fastapi/_compat/v2.py",
+   "fastapi/routing.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/_compat/v2.py": "fastapi._compat.v2",
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi._compat.v2",
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.v2.ModelField.__hash__",
+   "fastapi.routing.get_request_handler"
+  ],
+  "gold_node_rule": {
+   "fastapi.routing.get_request_handler": "removed",
+   "fastapi._compat.v2.ModelField.__hash__": "context"
+  },
+  "gold_node_ambiguous": [
+   "fastapi._compat.v2.ModelField.__hash__"
+  ]
+ },
+ "fastapi_15280": {
+  "repo": "fastapi",
+  "graph": "fastapi_6ee87478d821171139264cd9cd17cbd2232934ce",
+  "files": [
+   "docs_src/vibe/tutorial001_py310.py",
+   "fastapi/applications.py"
+  ],
+  "new_files": [
+   "docs_src/vibe/tutorial001_py310.py"
+  ],
+  "file_modules": {
+   "fastapi/applications.py": "fastapi.applications"
+  },
+  "gold_modules": [
+   "fastapi.applications"
+  ],
+  "gold_nodes": [
+   "fastapi.applications.FastAPI.websocket_route"
+  ],
+  "gold_node_rule": {
+   "fastapi.applications.FastAPI.websocket_route": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14964": {
+  "repo": "fastapi",
+  "graph": "fastapi_bc06e4296d588f39f38c7ac2fc96d3913c565962",
+  "files": [
+   "fastapi/responses.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/responses.py": "fastapi.responses"
+  },
+  "gold_modules": [
+   "fastapi.responses"
+  ],
+  "gold_nodes": [
+   "fastapi.responses.UJSONResponse"
+  ],
+  "gold_node_rule": {
+   "fastapi.responses.UJSONResponse": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.responses.UJSONResponse"
+  ]
+ },
+ "fastapi_15023": {
+  "repo": "fastapi",
+  "graph": "fastapi_c0836dc1b7f4ba91e9563c8c4ccd0ebe655bc914",
+  "files": [
+   "docs_src/stream_data/tutorial002_py310.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "docs_src/stream_data/tutorial002_py310.py": "stream_data.tutorial002_py310"
+  },
+  "gold_modules": [
+   "stream_data.tutorial002_py310"
+  ],
+  "gold_nodes": [
+   "stream_data.tutorial002_py310.stream_image_no_async_no_annotation"
+  ],
+  "gold_node_rule": {
+   "stream_data.tutorial002_py310.stream_image_no_async_no_annotation": "removed"
+  },
+  "gold_node_ambiguous": [
+   "stream_data.tutorial002_py310.stream_image_no_async_no_annotation"
+  ]
+ },
+ "fastapi_14986": {
+  "repo": "fastapi",
+  "graph": "fastapi_2f9c914d440e99fe8b62646b51e4d24c5bcd858b",
+  "files": [
+   "fastapi/applications.py",
+   "fastapi/openapi/docs.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/applications.py": "fastapi.applications",
+   "fastapi/openapi/docs.py": "fastapi.openapi.docs"
+  },
+  "gold_modules": [
+   "fastapi.applications",
+   "fastapi.openapi.docs"
+  ],
+  "gold_nodes": [
+   "fastapi.applications.FastAPI.setup",
+   "fastapi.openapi.docs.get_swagger_ui_html"
+  ],
+  "gold_node_rule": {
+   "fastapi.applications.FastAPI.setup": "removed",
+   "fastapi.openapi.docs.get_swagger_ui_html": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14978": {
+  "repo": "fastapi",
+  "graph": "fastapi_94a1ee749e63591e6e275b726a66e07a25f6c407",
+  "files": [
+   "docs_src/strict_content_type/tutorial001_py310.py",
+   "fastapi/applications.py",
+   "fastapi/routing.py"
+  ],
+  "new_files": [
+   "docs_src/strict_content_type/tutorial001_py310.py"
+  ],
+  "file_modules": {
+   "fastapi/applications.py": "fastapi.applications",
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.applications",
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.applications.FastAPI.__init__",
+   "fastapi.routing.APIRoute.__init__",
+   "fastapi.routing.APIRoute.get_route_handler",
+   "fastapi.routing.APIRouter.__init__",
+   "fastapi.routing.APIRouter.add_api_route",
+   "fastapi.routing.APIRouter.include_router",
+   "fastapi.routing.get_request_handler"
+  ],
+  "gold_node_rule": {
+   "fastapi.applications.FastAPI.__init__": "context",
+   "fastapi.routing.get_request_handler": "removed",
+   "fastapi.routing.APIRoute.__init__": "context",
+   "fastapi.routing.APIRoute.get_route_handler": "context",
+   "fastapi.routing.APIRouter.__init__": "context",
+   "fastapi.routing.APIRouter.add_api_route": "context",
+   "fastapi.routing.APIRouter.include_router": "context"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.applications.FastAPI.__init__",
+   "fastapi.routing.APIRoute.__init__",
+   "fastapi.routing.APIRoute.get_route_handler",
+   "fastapi.routing.APIRouter.__init__",
+   "fastapi.routing.APIRouter.add_api_route",
+   "fastapi.routing.APIRouter.include_router",
+   "fastapi.routing.get_request_handler"
+  ]
+ },
+ "requests_7505": {
+  "repo": "requests",
+  "graph": "requests_6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6",
+  "files": [
+   "src/requests/_types.py",
+   "src/requests/models.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/_types.py": "requests._types",
+   "src/requests/models.py": "requests.models"
+  },
+  "gold_modules": [
+   "requests._types",
+   "requests.models"
+  ],
+  "gold_nodes": [
+   "requests._types.SupportsItems",
+   "requests.models.PreparedRequest.prepare_body",
+   "requests.models.RequestEncodingMixin._encode_files",
+   "requests.models.RequestEncodingMixin._encode_params"
+  ],
+  "gold_node_rule": {
+   "requests._types.SupportsItems": "context",
+   "requests.models.RequestEncodingMixin._encode_params": "removed",
+   "requests.models.RequestEncodingMixin._encode_files": "removed",
+   "requests.models.PreparedRequest.prepare_body": "removed"
+  },
+  "gold_node_ambiguous": [
+   "requests._types.SupportsItems",
+   "requests.models.RequestEncodingMixin._encode_files"
+  ]
+ },
+ "requests_7502": {
+  "repo": "requests",
+  "graph": "requests_661970d171d9c3e12e4c789c4768db647d8c4da0",
+  "files": [
+   "src/requests/models.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/models.py": "requests.models"
+  },
+  "gold_modules": [
+   "requests.models"
+  ],
+  "gold_nodes": [
+   "requests.models.RequestEncodingMixin._encode_files"
+  ],
+  "gold_node_rule": {
+   "requests.models.RequestEncodingMixin._encode_files": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "requests_7433": {
+  "repo": "requests",
+  "graph": "requests_0b401c76b6e80a4eecf3c690085b2553f6e261ca",
+  "files": [
+   "src/requests/models.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/models.py": "requests.models"
+  },
+  "gold_modules": [
+   "requests.models"
+  ],
+  "gold_nodes": [
+   "requests.models.PreparedRequest.prepare_body"
+  ],
+  "gold_node_rule": {
+   "requests.models.PreparedRequest.prepare_body": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "requests_7427": {
+  "repo": "requests",
+  "graph": "requests_b684dcb9bbf3aa557d1238e72062c4a29737dd1c",
+  "files": [
+   "src/requests/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/utils.py": "requests.utils"
+  },
+  "gold_modules": [
+   "requests.utils"
+  ],
+  "gold_nodes": [
+   "requests.utils.should_bypass_proxies"
+  ],
+  "gold_node_rule": {
+   "requests.utils.should_bypass_proxies": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "requests_7315": {
+  "repo": "requests",
+  "graph": "requests_6360477c52303c9445b45fa8744b02d05a2f0905",
+  "files": [
+   "src/requests/adapters.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/adapters.py": "requests.adapters"
+  },
+  "gold_modules": [
+   "requests.adapters"
+  ],
+  "gold_nodes": [
+   "requests.adapters.HTTPAdapter.request_url"
+  ],
+  "gold_node_rule": {
+   "requests.adapters.HTTPAdapter.request_url": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "requests_7328": {
+  "repo": "requests",
+  "graph": "requests_cbce031327be4f1b4b5fd041ff4dcaa8efa2ce53",
+  "files": [
+   "src/requests/sessions.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/sessions.py": "requests.sessions"
+  },
+  "gold_modules": [
+   "requests.sessions"
+  ],
+  "gold_nodes": [
+   "requests.sessions.SessionRedirectMixin.resolve_redirects"
+  ],
+  "gold_node_rule": {
+   "requests.sessions.SessionRedirectMixin.resolve_redirects": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "requests_7309": {
+  "repo": "requests",
+  "graph": "requests_7407309c8a8a73aa2f4337184025d440bbedab7a",
+  "files": [
+   "src/requests/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/utils.py": "requests.utils"
+  },
+  "gold_modules": [
+   "requests.utils"
+  ],
+  "gold_nodes": [
+   "requests.utils._parse_content_type_header"
+  ],
+  "gold_node_rule": {
+   "requests.utils._parse_content_type_header": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "requests_7205": {
+  "repo": "requests",
+  "graph": "requests_1b40fdd004bfc8ba5301bcf8a6908264e9b6b877",
+  "files": [
+   "src/requests/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/utils.py": "requests.utils"
+  },
+  "gold_modules": [
+   "requests.utils"
+  ],
+  "gold_nodes": [
+   "requests.utils.get_netrc_auth"
+  ],
+  "gold_node_rule": {
+   "requests.utils.get_netrc_auth": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_4070": {
+  "repo": "rich",
+  "graph": "rich_fc41075a3206d2a5fd846c6f41c4d2becab814fa",
+  "files": [
+   "rich/_emoji_replace.py",
+   "rich/console.py",
+   "rich/emoji.py",
+   "rich/logging.py",
+   "rich/protocol.py",
+   "rich/repr.py",
+   "rich/segment.py",
+   "rich/syntax.py",
+   "rich/theme.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/_emoji_replace.py": "rich._emoji_replace",
+   "rich/console.py": "rich.console",
+   "rich/emoji.py": "rich.emoji",
+   "rich/logging.py": "rich.logging",
+   "rich/protocol.py": "rich.protocol",
+   "rich/repr.py": "rich.repr",
+   "rich/segment.py": "rich.segment",
+   "rich/syntax.py": "rich.syntax",
+   "rich/theme.py": "rich.theme"
+  },
+  "gold_modules": [
+   "rich._emoji_replace",
+   "rich.console",
+   "rich.emoji",
+   "rich.logging",
+   "rich.protocol",
+   "rich.repr",
+   "rich.segment",
+   "rich.syntax",
+   "rich.theme"
+  ],
+  "gold_nodes": [
+   "rich._emoji_replace._emoji_replace",
+   "rich.console.Console._caller_frame_info",
+   "rich.console.Console._collect_renderables",
+   "rich.console.Console.export_html",
+   "rich.console.Console.export_svg",
+   "rich.console.Console.input",
+   "rich.console.Console.log",
+   "rich.console.Console.render",
+   "rich.console._svg_hash",
+   "rich.emoji.Emoji.__init__",
+   "rich.logging.RichHandler.emit",
+   "rich.logging.RichHandler.render",
+   "rich.logging.RichHandler.render_message",
+   "rich.protocol.rich_cast",
+   "rich.repr.auto_rich_repr",
+   "rich.theme.Theme.from_file"
+  ],
+  "gold_node_rule": {
+   "rich.console.Console.render": "removed",
+   "rich.console.Console._collect_renderables": "context",
+   "rich.console.Console._caller_frame_info": "removed",
+   "rich.console.Console.log": "context",
+   "rich.console.Console.input": "removed",
+   "rich.console.Console.export_html": "context",
+   "rich.console.Console.export_svg": "context",
+   "rich.console._svg_hash": "removed",
+   "rich.logging.RichHandler.emit": "context",
+   "rich.logging.RichHandler.render_message": "removed",
+   "rich.logging.RichHandler.render": "removed",
+   "rich._emoji_replace._emoji_replace": "removed",
+   "rich.protocol.rich_cast": "removed",
+   "rich.repr.auto_rich_repr": "context",
+   "rich.emoji.Emoji.__init__": "context",
+   "rich.theme.Theme.from_file": "context"
+  },
+  "gold_node_ambiguous": [
+   "rich.console.Console.export_html",
+   "rich.console._svg_hash"
+  ]
+ },
+ "rich_4077": {
+  "repo": "rich",
+  "graph": "rich_58ac15120fe254886c10d6253667733c83604cb4",
+  "files": [
+   "rich/file_proxy.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/file_proxy.py": "rich.file_proxy"
+  },
+  "gold_modules": [
+   "rich.file_proxy"
+  ],
+  "gold_nodes": [
+   "rich.file_proxy.FileProxy.fileno"
+  ],
+  "gold_node_rule": {
+   "rich.file_proxy.FileProxy.fileno": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_4079": {
+  "repo": "rich",
+  "graph": "rich_19c67b9a3479841e9133bea94607c89ee931d3fc",
+  "files": [
+   "rich/markdown.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/markdown.py": "rich.markdown"
+  },
+  "gold_modules": [
+   "rich.markdown"
+  ],
+  "gold_nodes": [
+   "rich.markdown.TableDataElement.on_text"
+  ],
+  "gold_node_rule": {
+   "rich.markdown.TableDataElement.on_text": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_4076": {
+  "repo": "rich",
+  "graph": "rich_9cb198944f8184df92217efc8b20d3fffa4b4fa0",
+  "files": [
+   "rich/ansi.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/ansi.py": "rich.ansi"
+  },
+  "gold_modules": [
+   "rich.ansi"
+  ],
+  "gold_nodes": [
+   "rich.ansi.AnsiDecoder.decode"
+  ],
+  "gold_node_rule": {
+   "rich.ansi.AnsiDecoder.decode": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_4075": {
+  "repo": "rich",
+  "graph": "rich_1fc7cb210ae52eb099df39818ddb9569e5b14c7b",
+  "files": [
+   "rich/console.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/console.py": "rich.console"
+  },
+  "gold_modules": [
+   "rich.console"
+  ],
+  "gold_nodes": [
+   "rich.console.Console.print",
+   "rich.console.Console.save_text"
+  ],
+  "gold_node_rule": {
+   "rich.console.Console.print": "removed",
+   "rich.console.Console.save_text": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.console.Console.print"
+  ]
+ },
+ "rich_4006": {
+  "repo": "rich",
+  "graph": "rich_27701029082052c6541031b6f139097230253900",
+  "files": [
+   "rich/cells.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/cells.py": "rich.cells"
+  },
+  "gold_modules": [
+   "rich.cells"
+  ],
+  "gold_nodes": [
+   "rich.cells.split_graphemes"
+  ],
+  "gold_node_rule": {
+   "rich.cells.split_graphemes": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.cells.split_graphemes"
+  ]
+ },
+ "fastapi_14258": {
+  "repo": "fastapi",
+  "graph": "fastapi_e94028ab60d18080810910352bc9129e8046c92d",
+  "files": [
+   "fastapi/routing.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.routing.APIRouter.include_router"
+  ],
+  "gold_node_rule": {
+   "fastapi.routing.APIRouter.include_router": "context"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.routing.APIRouter.include_router"
+  ]
+ },
+ "fastapi_14851": {
+  "repo": "fastapi",
+  "graph": "fastapi_8e50c55fd90c4433ddc9096ff439da9498a8314a",
+  "files": [
+   "fastapi/routing.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.routing.APIRouter.__init__",
+   "fastapi.routing._merge_lifespan_context"
+  ],
+  "gold_node_rule": {
+   "fastapi.routing._merge_lifespan_context": "context",
+   "fastapi.routing.APIRouter.__init__": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14873": {
+  "repo": "fastapi",
+  "graph": "fastapi_cd31576d5704b6aef1bdadc43770238cd88aad2b",
+  "files": [
+   "fastapi/routing.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.routing.APIRouter.__init__"
+  ],
+  "gold_node_rule": {
+   "fastapi.routing.APIRouter.__init__": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_13920": {
+  "repo": "fastapi",
+  "graph": "fastapi_0dd42b746e17d33a74ea267a62eace9ccdccf345",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.analyze_param"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.analyze_param": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14794": {
+  "repo": "fastapi",
+  "graph": "fastapi_464c359bb03f7ba72330198cc9f44df36194837d",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.analyze_param"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.analyze_param": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14786": {
+  "repo": "fastapi",
+  "graph": "fastapi_eacbce24c9d299c6a28110d9fc8ac50f53cddb08",
+  "files": [
+   "fastapi/security/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/security/utils.py": "fastapi.security.utils"
+  },
+  "gold_modules": [
+   "fastapi.security.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.security.utils.get_authorization_scheme_param"
+  ],
+  "gold_node_rule": {
+   "fastapi.security.utils.get_authorization_scheme_param": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14492": {
+  "repo": "fastapi",
+  "graph": "fastapi_a456e92a21d5b94a67d6d0fd070218df09444443",
+  "files": [
+   "docs_src/metadata/tutorial001_1_py39.py"
+  ],
+  "new_files": [],
+  "file_modules": {},
+  "gold_modules": [],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14479": {
+  "repo": "fastapi",
+  "graph": "fastapi_2b212ddd7604891d42e2ffbafe764c334230bdb7",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14463": {
+  "repo": "fastapi",
+  "graph": "fastapi_f2687dc1bb01f4cb62eee90e656b61c38c2aaf6a",
+  "files": [
+   "fastapi/openapi/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils"
+  },
+  "gold_modules": [
+   "fastapi.openapi.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.openapi.utils.get_openapi_path"
+  ],
+  "gold_node_rule": {
+   "fastapi.openapi.utils.get_openapi_path": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_12942": {
+  "repo": "fastapi",
+  "graph": "fastapi_27c0f7e75fc0ce26ca75295d455eb36f0ca033d3",
+  "files": [
+   "fastapi/_compat.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/_compat.py": "fastapi._compat"
+  },
+  "gold_modules": [
+   "fastapi._compat"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.field_annotation_is_complex"
+  ],
+  "gold_node_rule": {
+   "fastapi._compat.field_annotation_is_complex": "context"
+  },
+  "gold_node_ambiguous": [
+   "fastapi._compat.field_annotation_is_complex"
+  ]
+ },
+ "fastapi_14099": {
+  "repo": "fastapi",
+  "graph": "fastapi_861b22c40897a03d2d7e5926923d962121ed5e2e",
+  "files": [
+   "docs_src/dependencies/tutorial013_an_py310.py",
+   "docs_src/dependencies/tutorial014_an_py310.py",
+   "fastapi/applications.py",
+   "fastapi/middleware/asyncexitstack.py",
+   "fastapi/routing.py"
+  ],
+  "new_files": [
+   "docs_src/dependencies/tutorial013_an_py310.py",
+   "docs_src/dependencies/tutorial014_an_py310.py",
+   "fastapi/middleware/asyncexitstack.py"
+  ],
+  "file_modules": {
+   "fastapi/applications.py": "fastapi.applications",
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.applications",
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.applications.FastAPI.openapi",
+   "fastapi.routing._prepare_response_content",
+   "fastapi.routing.get_request_handler",
+   "fastapi.routing.get_websocket_app"
+  ],
+  "gold_node_rule": {
+   "fastapi.applications.FastAPI.openapi": "context",
+   "fastapi.routing._prepare_response_content": "context",
+   "fastapi.routing.get_request_handler": "removed",
+   "fastapi.routing.get_websocket_app": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.applications.FastAPI.openapi",
+   "fastapi.routing.get_request_handler",
+   "fastapi.routing.get_websocket_app"
+  ]
+ },
+ "fastapi_14609": {
+  "repo": "fastapi",
+  "graph": "fastapi_1b3bea8b6be2220cc1544653ea785d2134fcb35b",
+  "files": [
+   "docs_src/request_form_models/tutorial002_pv1_an_py39.py",
+   "docs_src/request_form_models/tutorial002_pv1_py39.py",
+   "fastapi/_compat/__init__.py",
+   "fastapi/_compat/main.py",
+   "fastapi/_compat/may_v1.py",
+   "fastapi/_compat/model_field.py",
+   "fastapi/_compat/shared.py",
+   "fastapi/_compat/v1.py",
+   "fastapi/_compat/v2.py",
+   "fastapi/datastructures.py",
+   "fastapi/dependencies/utils.py",
+   "fastapi/encoders.py",
+   "fastapi/exceptions.py",
+   "fastapi/openapi/models.py",
+   "fastapi/openapi/utils.py",
+   "fastapi/param_functions.py",
+   "fastapi/params.py",
+   "fastapi/routing.py",
+   "fastapi/temp_pydantic_v1_params.py",
+   "fastapi/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "docs_src/request_form_models/tutorial002_pv1_an_py39.py": "request_form_models.tutorial002_pv1_an_py39",
+   "docs_src/request_form_models/tutorial002_pv1_py39.py": "request_form_models.tutorial002_pv1_py39",
+   "fastapi/_compat/main.py": "fastapi._compat.main",
+   "fastapi/_compat/may_v1.py": "fastapi._compat.may_v1",
+   "fastapi/_compat/model_field.py": "fastapi._compat.model_field",
+   "fastapi/_compat/shared.py": "fastapi._compat.shared",
+   "fastapi/_compat/v1.py": "fastapi._compat.v1",
+   "fastapi/_compat/v2.py": "fastapi._compat.v2",
+   "fastapi/datastructures.py": "fastapi.datastructures",
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils",
+   "fastapi/encoders.py": "fastapi.encoders",
+   "fastapi/exceptions.py": "fastapi.exceptions",
+   "fastapi/openapi/models.py": "fastapi.openapi.models",
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils",
+   "fastapi/param_functions.py": "fastapi.param_functions",
+   "fastapi/params.py": "fastapi.params",
+   "fastapi/routing.py": "fastapi.routing",
+   "fastapi/temp_pydantic_v1_params.py": "fastapi.temp_pydantic_v1_params",
+   "fastapi/utils.py": "fastapi.utils"
+  },
+  "gold_modules": [
+   "fastapi._compat.main",
+   "fastapi._compat.may_v1",
+   "fastapi._compat.model_field",
+   "fastapi._compat.shared",
+   "fastapi._compat.v1",
+   "fastapi._compat.v2",
+   "fastapi.datastructures",
+   "fastapi.dependencies.utils",
+   "fastapi.encoders",
+   "fastapi.exceptions",
+   "fastapi.openapi.models",
+   "fastapi.openapi.utils",
+   "fastapi.param_functions",
+   "fastapi.params",
+   "fastapi.routing",
+   "fastapi.temp_pydantic_v1_params",
+   "fastapi.utils",
+   "request_form_models.tutorial002_pv1_an_py39",
+   "request_form_models.tutorial002_pv1_py39"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.main._get_model_config",
+   "fastapi._compat.main._is_error_wrapper",
+   "fastapi._compat.main._is_model_class",
+   "fastapi._compat.main._is_model_field",
+   "fastapi._compat.main._is_undefined",
+   "fastapi._compat.main._model_dump",
+   "fastapi._compat.main.copy_field_info",
+   "fastapi._compat.main.create_body_model",
+   "fastapi._compat.main.get_annotation_from_field_info",
+   "fastapi._compat.main.get_cached_model_fields",
+   "fastapi._compat.main.get_compat_model_name_map",
+   "fastapi._compat.main.get_definitions",
+   "fastapi._compat.main.get_schema_from_model_field",
+   "fastapi._compat.main.is_bytes_field",
+   "fastapi._compat.main.is_bytes_sequence_field",
+   "fastapi._compat.main.is_scalar_field",
+   "fastapi._compat.main.is_scalar_sequence_field",
+   "fastapi._compat.main.is_sequence_field",
+   "fastapi._compat.main.serialize_sequence_value",
+   "fastapi._compat.may_v1.AnyUrl",
+   "fastapi._compat.may_v1.BaseConfig",
+   "fastapi._compat.may_v1.BaseModel",
+   "fastapi._compat.may_v1.Color",
+   "fastapi._compat.may_v1.CoreSchema",
+   "fastapi._compat.may_v1.ErrorWrapper",
+   "fastapi._compat.may_v1.FieldInfo",
+   "fastapi._compat.may_v1.GetJsonSchemaHandler",
+   "fastapi._compat.may_v1.JsonSchemaValue",
+   "fastapi._compat.may_v1.ModelField",
+   "fastapi._compat.may_v1.NameEmail",
+   "fastapi._compat.may_v1.RequiredParam",
+   "fastapi._compat.may_v1.SecretBytes",
+   "fastapi._compat.may_v1.SecretStr",
+   "fastapi._compat.may_v1.Undefined",
+   "fastapi._compat.may_v1.UndefinedType",
+   "fastapi._compat.may_v1.Url",
+   "fastapi._compat.may_v1._normalize_errors",
+   "fastapi._compat.may_v1._regenerate_error_with_loc",
+   "fastapi._compat.may_v1.get_definitions",
+   "fastapi._compat.model_field.ModelField",
+   "fastapi._compat.model_field.ModelField.alias",
+   "fastapi._compat.model_field.ModelField.default",
+   "fastapi._compat.model_field.ModelField.get_default",
+   "fastapi._compat.model_field.ModelField.required",
+   "fastapi._compat.model_field.ModelField.serialize",
+   "fastapi._compat.model_field.ModelField.type_",
+   "fastapi._compat.model_field.ModelField.validate",
+   "fastapi._compat.shared._annotation_is_complex",
+   "fastapi._compat.shared.annotation_is_pydantic_v1",
+   "fastapi._compat.v1.GenerateJsonSchema",
+   "fastapi._compat.v1.PydanticSchemaGenerationError",
+   "fastapi._compat.v1._get_model_config",
+   "fastapi._compat.v1._model_dump",
+   "fastapi._compat.v1.copy_field_info",
+   "fastapi._compat.v1.create_body_model",
+   "fastapi._compat.v1.get_definitions",
+   "fastapi._compat.v1.get_model_definitions",
+   "fastapi._compat.v1.get_model_fields",
+   "fastapi._compat.v1.get_schema_from_model_field",
+   "fastapi._compat.v1.is_bytes_field",
+   "fastapi._compat.v1.is_bytes_sequence_field",
+   "fastapi._compat.v1.is_pv1_scalar_field",
+   "fastapi._compat.v1.is_scalar_field",
+   "fastapi._compat.v1.is_sequence_field",
+   "fastapi._compat.v1.serialize_sequence_value",
+   "fastapi._compat.v1.with_info_plain_validator_function",
+   "fastapi._compat.v2.ModelField.validate",
+   "fastapi._compat.v2._get_model_config",
+   "fastapi._compat.v2._model_dump",
+   "fastapi._compat.v2.get_annotation_from_field_info",
+   "fastapi._compat.v2.get_long_model_name",
+   "fastapi._compat.v2.get_model_name_map",
+   "fastapi.datastructures.UploadFile.__get_pydantic_core_schema__",
+   "fastapi.datastructures.UploadFile.__get_pydantic_json_schema__",
+   "fastapi.dependencies.utils._get_flat_fields_from_params",
+   "fastapi.dependencies.utils._get_multidict_value",
+   "fastapi.dependencies.utils._should_embed_body_fields",
+   "fastapi.dependencies.utils._validate_value_with_model_field",
+   "fastapi.dependencies.utils.analyze_param",
+   "fastapi.dependencies.utils.get_body_field",
+   "fastapi.dependencies.utils.get_dependant",
+   "fastapi.dependencies.utils.is_union_of_base_models",
+   "fastapi.dependencies.utils.request_params_to_args",
+   "fastapi.encoders.jsonable_encoder",
+   "fastapi.exceptions.FastAPIDeprecationWarning",
+   "fastapi.openapi.models.EmailStr.__get_pydantic_core_schema__",
+   "fastapi.openapi.models.EmailStr.__get_pydantic_json_schema__",
+   "fastapi.openapi.utils._get_openapi_operation_parameters",
+   "fastapi.openapi.utils.get_fields_from_routes",
+   "fastapi.openapi.utils.get_openapi_operation_request_body",
+   "fastapi.openapi.utils.get_openapi_path",
+   "fastapi.param_functions.Query",
+   "fastapi.params.Body.__init__",
+   "fastapi.params.File.__init__",
+   "fastapi.params.Form.__init__",
+   "fastapi.params.Header.__init__",
+   "fastapi.params.Query.__init__",
+   "fastapi.routing.APIRoute.__init__",
+   "fastapi.routing._prepare_response_content",
+   "fastapi.routing.get_request_handler",
+   "fastapi.routing.get_websocket_app",
+   "fastapi.temp_pydantic_v1_params.Body",
+   "fastapi.temp_pydantic_v1_params.Body.__init__",
+   "fastapi.temp_pydantic_v1_params.Cookie",
+   "fastapi.temp_pydantic_v1_params.File",
+   "fastapi.temp_pydantic_v1_params.File.__init__",
+   "fastapi.temp_pydantic_v1_params.Form",
+   "fastapi.temp_pydantic_v1_params.Form.__init__",
+   "fastapi.temp_pydantic_v1_params.Header",
+   "fastapi.temp_pydantic_v1_params.Header.__init__",
+   "fastapi.temp_pydantic_v1_params.Param",
+   "fastapi.temp_pydantic_v1_params.Param.__repr__",
+   "fastapi.temp_pydantic_v1_params.Path",
+   "fastapi.temp_pydantic_v1_params.Path.__init__",
+   "fastapi.temp_pydantic_v1_params.Query",
+   "fastapi.utils.create_cloned_field",
+   "fastapi.utils.create_model_field",
+   "request_form_models.tutorial002_pv1_an_py39.Config",
+   "request_form_models.tutorial002_pv1_an_py39.FormData",
+   "request_form_models.tutorial002_pv1_py39.Config",
+   "request_form_models.tutorial002_pv1_py39.FormData"
+  ],
+  "gold_node_rule": {
+   "fastapi.utils.create_model_field": "removed",
+   "fastapi.utils.create_cloned_field": "removed",
+   "fastapi.encoders.jsonable_encoder": "removed",
+   "fastapi.param_functions.Query": "removed",
+   "fastapi.params.Query.__init__": "removed",
+   "fastapi.params.Header.__init__": "removed",
+   "fastapi.params.Body.__init__": "removed",
+   "fastapi.params.Form.__init__": "removed",
+   "fastapi.params.File.__init__": "removed",
+   "fastapi.temp_pydantic_v1_params.Param": "removed",
+   "fastapi.temp_pydantic_v1_params.Param.__repr__": "removed",
+   "fastapi.temp_pydantic_v1_params.Path": "removed",
+   "fastapi.temp_pydantic_v1_params.Path.__init__": "removed",
+   "fastapi.temp_pydantic_v1_params.Query": "removed",
+   "fastapi.temp_pydantic_v1_params.Header": "removed",
+   "fastapi.temp_pydantic_v1_params.Header.__init__": "removed",
+   "fastapi.temp_pydantic_v1_params.Cookie": "removed",
+   "fastapi.temp_pydantic_v1_params.Body": "removed",
+   "fastapi.temp_pydantic_v1_params.Body.__init__": "removed",
+   "fastapi.temp_pydantic_v1_params.Form": "removed",
+   "fastapi.temp_pydantic_v1_params.Form.__init__": "removed",
+   "fastapi.temp_pydantic_v1_params.File": "removed",
+   "fastapi.temp_pydantic_v1_params.File.__init__": "removed",
+   "fastapi.exceptions.FastAPIDeprecationWarning": "context",
+   "fastapi.datastructures.UploadFile.__get_pydantic_json_schema__": "removed",
+   "fastapi.datastructures.UploadFile.__get_pydantic_core_schema__": "removed",
+   "fastapi.routing._prepare_response_content": "removed",
+   "fastapi.routing.get_request_handler": "removed",
+   "fastapi.routing.get_websocket_app": "removed",
+   "fastapi.routing.APIRoute.__init__": "removed",
+   "fastapi.dependencies.utils._get_flat_fields_from_params": "removed",
+   "fastapi.dependencies.utils.get_dependant": "removed",
+   "fastapi.dependencies.utils.analyze_param": "removed",
+   "fastapi.dependencies.utils._validate_value_with_model_field": "removed",
+   "fastapi.dependencies.utils._get_multidict_value": "removed",
+   "fastapi.dependencies.utils.request_params_to_args": "removed",
+   "fastapi.dependencies.utils.is_union_of_base_models": "removed",
+   "fastapi.dependencies.utils._should_embed_body_fields": "removed",
+   "fastapi.dependencies.utils.get_body_field": "removed",
+   "fastapi._compat.shared._annotation_is_complex": "removed",
+   "fastapi._compat.shared.annotation_is_pydantic_v1": "removed",
+   "fastapi._compat.may_v1.AnyUrl": "removed",
+   "fastapi._compat.may_v1.BaseConfig": "removed",
+   "fastapi._compat.may_v1.BaseModel": "removed",
+   "fastapi._compat.may_v1.Color": "removed",
+   "fastapi._compat.may_v1.CoreSchema": "removed",
+   "fastapi._compat.may_v1.ErrorWrapper": "removed",
+   "fastapi._compat.may_v1.FieldInfo": "removed",
+   "fastapi._compat.may_v1.GetJsonSchemaHandler": "removed",
+   "fastapi._compat.may_v1.JsonSchemaValue": "removed",
+   "fastapi._compat.may_v1.ModelField": "removed",
+   "fastapi._compat.may_v1.NameEmail": "removed",
+   "fastapi._compat.may_v1.RequiredParam": "removed",
+   "fastapi._compat.may_v1.SecretBytes": "removed",
+   "fastapi._compat.may_v1.SecretStr": "removed",
+   "fastapi._compat.may_v1.Undefined": "removed",
+   "fastapi._compat.may_v1.UndefinedType": "removed",
+   "fastapi._compat.may_v1.Url": "removed",
+   "fastapi._compat.may_v1.get_definitions": "removed",
+   "fastapi._compat.may_v1._normalize_errors": "removed",
+   "fastapi._compat.may_v1._regenerate_error_with_loc": "removed",
+   "fastapi._compat.main.get_cached_model_fields": "removed",
+   "fastapi._compat.main._is_undefined": "removed",
+   "fastapi._compat.main._get_model_config": "removed",
+   "fastapi._compat.main._model_dump": "removed",
+   "fastapi._compat.main._is_error_wrapper": "removed",
+   "fastapi._compat.main.copy_field_info": "removed",
+   "fastapi._compat.main.create_body_model": "removed",
+   "fastapi._compat.main.get_annotation_from_field_info": "removed",
+   "fastapi._compat.main.is_bytes_field": "removed",
+   "fastapi._compat.main.is_bytes_sequence_field": "removed",
+   "fastapi._compat.main.is_scalar_field": "removed",
+   "fastapi._compat.main.is_scalar_sequence_field": "removed",
+   "fastapi._compat.main.is_sequence_field": "removed",
+   "fastapi._compat.main.serialize_sequence_value": "removed",
+   "fastapi._compat.main.get_compat_model_name_map": "removed",
+   "fastapi._compat.main.get_definitions": "removed",
+   "fastapi._compat.main.get_schema_from_model_field": "removed",
+   "fastapi._compat.main._is_model_field": "removed",
+   "fastapi._compat.main._is_model_class": "removed",
+   "fastapi._compat.v2.ModelField.validate": "removed",
+   "fastapi._compat.v2.get_annotation_from_field_info": "removed",
+   "fastapi._compat.v2._model_dump": "removed",
+   "fastapi._compat.v2._get_model_config": "removed",
+   "fastapi._compat.v2.get_model_name_map": "removed",
+   "fastapi._compat.v2.get_long_model_name": "removed",
+   "fastapi._compat.v1.GenerateJsonSchema": "removed",
+   "fastapi._compat.v1.PydanticSchemaGenerationError": "removed",
+   "fastapi._compat.v1.with_info_plain_validator_function": "removed",
+   "fastapi._compat.v1.get_model_definitions": "removed",
+   "fastapi._compat.v1.is_pv1_scalar_field": "removed",
+   "fastapi._compat.v1._model_dump": "removed",
+   "fastapi._compat.v1._get_model_config": "removed",
+   "fastapi._compat.v1.get_schema_from_model_field": "removed",
+   "fastapi._compat.v1.get_definitions": "removed",
+   "fastapi._compat.v1.is_scalar_field": "removed",
+   "fastapi._compat.v1.is_sequence_field": "removed",
+   "fastapi._compat.v1.is_bytes_field": "removed",
+   "fastapi._compat.v1.is_bytes_sequence_field": "removed",
+   "fastapi._compat.v1.copy_field_info": "removed",
+   "fastapi._compat.v1.serialize_sequence_value": "removed",
+   "fastapi._compat.v1.create_body_model": "removed",
+   "fastapi._compat.v1.get_model_fields": "removed",
+   "fastapi._compat.model_field.ModelField": "removed",
+   "fastapi._compat.model_field.ModelField.alias": "removed",
+   "fastapi._compat.model_field.ModelField.required": "removed",
+   "fastapi._compat.model_field.ModelField.default": "removed",
+   "fastapi._compat.model_field.ModelField.type_": "removed",
+   "fastapi._compat.model_field.ModelField.get_default": "removed",
+   "fastapi._compat.model_field.ModelField.validate": "removed",
+   "fastapi._compat.model_field.ModelField.serialize": "removed",
+   "fastapi.openapi.utils._get_openapi_operation_parameters": "removed",
+   "fastapi.openapi.utils.get_openapi_operation_request_body": "removed",
+   "fastapi.openapi.utils.get_openapi_path": "removed",
+   "fastapi.openapi.utils.get_fields_from_routes": "removed",
+   "fastapi.openapi.models.EmailStr.__get_pydantic_json_schema__": "removed",
+   "fastapi.openapi.models.EmailStr.__get_pydantic_core_schema__": "removed",
+   "request_form_models.tutorial002_pv1_py39.FormData": "removed",
+   "request_form_models.tutorial002_pv1_py39.Config": "removed",
+   "request_form_models.tutorial002_pv1_an_py39.FormData": "removed",
+   "request_form_models.tutorial002_pv1_an_py39.Config": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi._compat.main._is_model_field",
+   "fastapi._compat.main._model_dump",
+   "fastapi._compat.main.get_annotation_from_field_info",
+   "fastapi._compat.main.get_definitions",
+   "fastapi._compat.main.get_schema_from_model_field",
+   "fastapi._compat.model_field.ModelField.serialize",
+   "fastapi._compat.v1.get_model_definitions",
+   "fastapi._compat.v1.get_schema_from_model_field",
+   "fastapi._compat.v1.with_info_plain_validator_function",
+   "fastapi._compat.v2.get_annotation_from_field_info",
+   "fastapi.dependencies.utils.get_dependant",
+   "fastapi.openapi.utils._get_openapi_operation_parameters",
+   "fastapi.openapi.utils.get_openapi_operation_request_body",
+   "fastapi.openapi.utils.get_openapi_path",
+   "fastapi.param_functions.Query",
+   "fastapi.params.Body.__init__",
+   "fastapi.params.File.__init__",
+   "fastapi.params.Form.__init__",
+   "fastapi.params.Header.__init__",
+   "fastapi.params.Query.__init__",
+   "fastapi.temp_pydantic_v1_params.Body.__init__",
+   "fastapi.temp_pydantic_v1_params.File.__init__",
+   "fastapi.temp_pydantic_v1_params.Param.__repr__",
+   "fastapi.utils.create_cloned_field",
+   "fastapi.utils.create_model_field"
+  ]
+ },
+ "fastapi_14372": {
+  "repo": "fastapi",
+  "graph": "fastapi_566e3157a5517784c741dbf36e39687af326fe90",
+  "files": [
+   "fastapi/dependencies/utils.py",
+   "fastapi/params.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils",
+   "fastapi/params.py": "fastapi.params"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils",
+   "fastapi.params"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.analyze_param",
+   "fastapi.params.Depends"
+  ],
+  "gold_node_rule": {
+   "fastapi.params.Depends": "removed",
+   "fastapi.dependencies.utils.analyze_param": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.params.Depends"
+  ]
+ },
+ "fastapi_14349": {
+  "repo": "fastapi",
+  "graph": "fastapi_eaf611f9ee56de4f16c837d4f487a4b9fca507c4",
+  "files": [
+   "fastapi/_compat/v2.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/_compat/v2.py": "fastapi._compat.v2"
+  },
+  "gold_modules": [
+   "fastapi._compat.v2"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.v2._replace_refs"
+  ],
+  "gold_node_rule": {
+   "fastapi._compat.v2._replace_refs": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14512": {
+  "repo": "fastapi",
+  "graph": "fastapi_1fcec88ad2df4541b6a81c4786c4d039dc745e1e",
+  "files": [
+   "fastapi/_compat/v2.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/_compat/v2.py": "fastapi._compat.v2"
+  },
+  "gold_modules": [
+   "fastapi._compat.v2"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.v2.ModelField.__post_init__"
+  ],
+  "gold_node_rule": {
+   "fastapi._compat.v2.ModelField.__post_init__": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14487": {
+  "repo": "fastapi",
+  "graph": "fastapi_4a98a66778987648d2195155c9cbe0824d67b02a",
+  "files": [
+   "docs_src/handling_errors/tutorial004.py"
+  ],
+  "new_files": [],
+  "file_modules": {},
+  "gold_modules": [],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "fastapi_11355": {
+  "repo": "fastapi",
+  "graph": "fastapi_811fa898752e7f5697733a2958ff79ad8dfb5276",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.get_typed_return_annotation",
+   "fastapi.dependencies.utils.get_typed_signature"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.get_typed_signature": "removed",
+   "fastapi.dependencies.utils.get_typed_return_annotation": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.dependencies.utils.get_typed_return_annotation",
+   "fastapi.dependencies.utils.get_typed_signature"
+  ]
+ },
+ "fastapi_14485": {
+  "repo": "fastapi",
+  "graph": "fastapi_60699f306b67dc1f4918ebea17f04d7a48cda645",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.get_typed_return_annotation",
+   "fastapi.dependencies.utils.get_typed_signature"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.get_typed_signature": "removed",
+   "fastapi.dependencies.utils.get_typed_return_annotation": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.dependencies.utils.get_typed_return_annotation",
+   "fastapi.dependencies.utils.get_typed_signature"
+  ]
+ },
+ "fastapi_14482": {
+  "repo": "fastapi",
+  "graph": "fastapi_71a17b5932e38bcf798fcd05c5bb384e6d4db5bf",
+  "files": [
+   "fastapi/_compat/v2.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/_compat/v2.py": "fastapi._compat.v2"
+  },
+  "gold_modules": [
+   "fastapi._compat.v2"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.v2.ModelField.__post_init__",
+   "fastapi._compat.v2.get_model_fields"
+  ],
+  "gold_node_rule": {
+   "fastapi._compat.v2.ModelField.__post_init__": "removed",
+   "fastapi._compat.v2.get_model_fields": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14306": {
+  "repo": "fastapi",
+  "graph": "fastapi_08b09e5236e315b6f10265ed229f130d4befb4ea",
+  "files": [
+   "fastapi/exceptions.py",
+   "fastapi/routing.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/exceptions.py": "fastapi.exceptions",
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.exceptions",
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.exceptions.HTTPException",
+   "fastapi.exceptions.RequestValidationError.__init__",
+   "fastapi.exceptions.ResponseValidationError.__str__",
+   "fastapi.exceptions.ValidationException",
+   "fastapi.routing._prepare_response_content",
+   "fastapi.routing.get_request_handler",
+   "fastapi.routing.get_websocket_app"
+  ],
+  "gold_node_rule": {
+   "fastapi.exceptions.HTTPException": "context",
+   "fastapi.exceptions.ValidationException": "removed",
+   "fastapi.exceptions.RequestValidationError.__init__": "removed",
+   "fastapi.exceptions.ResponseValidationError.__str__": "removed",
+   "fastapi.routing._prepare_response_content": "context",
+   "fastapi.routing.get_request_handler": "removed",
+   "fastapi.routing.get_websocket_app": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.exceptions.RequestValidationError.__init__",
+   "fastapi.exceptions.ResponseValidationError.__str__",
+   "fastapi.exceptions.ValidationException"
+  ]
+ },
+ "fastapi_14458": {
+  "repo": "fastapi",
+  "graph": "fastapi_516169428d2fa189d34318ebc469a082c49c1189",
+  "files": [
+   "fastapi/dependencies/models.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/models.py": "fastapi.dependencies.models"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.models"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.models.Dependant.is_async_gen_callable",
+   "fastapi.dependencies.models.Dependant.is_coroutine_callable",
+   "fastapi.dependencies.models.Dependant.is_gen_callable"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.models.Dependant.is_gen_callable": "context",
+   "fastapi.dependencies.models.Dependant.is_async_gen_callable": "context",
+   "fastapi.dependencies.models.Dependant.is_coroutine_callable": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.dependencies.models.Dependant.is_async_gen_callable",
+   "fastapi.dependencies.models.Dependant.is_coroutine_callable",
+   "fastapi.dependencies.models.Dependant.is_gen_callable"
+  ]
+ },
+ "fastapi_14459": {
+  "repo": "fastapi",
+  "graph": "fastapi_eb1d50479ba0ac873e4ffa08a824b1d822ca3a17",
+  "files": [
+   "fastapi/dependencies/models.py",
+   "fastapi/dependencies/utils.py",
+   "fastapi/openapi/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/models.py": "fastapi.dependencies.models",
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils",
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.models",
+   "fastapi.dependencies.utils",
+   "fastapi.openapi.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.models.Dependant",
+   "fastapi.dependencies.models.Dependant._uses_scopes",
+   "fastapi.dependencies.models.SecurityRequirement",
+   "fastapi.dependencies.utils.get_dependant",
+   "fastapi.dependencies.utils.get_flat_dependant",
+   "fastapi.openapi.utils.get_openapi_security_definitions"
+  ],
+  "gold_node_rule": {
+   "fastapi.openapi.utils.get_openapi_security_definitions": "removed",
+   "fastapi.dependencies.utils.get_flat_dependant": "removed",
+   "fastapi.dependencies.utils.get_dependant": "removed",
+   "fastapi.dependencies.models.SecurityRequirement": "removed",
+   "fastapi.dependencies.models.Dependant": "context",
+   "fastapi.dependencies.models.Dependant._uses_scopes": "context"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.dependencies.models.Dependant._uses_scopes",
+   "fastapi.dependencies.models.SecurityRequirement"
+  ]
+ },
+ "fastapi_14448": {
+  "repo": "fastapi",
+  "graph": "fastapi_c57ac7bdf3613798c94caceff562a41fa16d4a2d",
+  "files": [
+   "fastapi/dependencies/models.py",
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/models.py": "fastapi.dependencies.models",
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.models",
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.models.Dependant",
+   "fastapi.dependencies.models.Dependant._unwrapped_call",
+   "fastapi.dependencies.models.Dependant.is_async_gen_callable",
+   "fastapi.dependencies.models.Dependant.is_coroutine_callable",
+   "fastapi.dependencies.models.Dependant.is_gen_callable",
+   "fastapi.dependencies.models.SecurityRequirement"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.models.SecurityRequirement": "context",
+   "fastapi.dependencies.models.Dependant": "removed",
+   "fastapi.dependencies.models.Dependant._unwrapped_call": "removed",
+   "fastapi.dependencies.models.Dependant.is_gen_callable": "removed",
+   "fastapi.dependencies.models.Dependant.is_async_gen_callable": "removed",
+   "fastapi.dependencies.models.Dependant.is_coroutine_callable": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.dependencies.models.Dependant._unwrapped_call",
+   "fastapi.dependencies.models.Dependant.is_coroutine_callable",
+   "fastapi.dependencies.models.SecurityRequirement"
+  ]
+ },
+ "fastapi_14455": {
+  "repo": "fastapi",
+  "graph": "fastapi_603df6e36f59cc4a3e189f506b8f36d1e816c3ac",
+  "files": [
+   "fastapi/openapi/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils"
+  },
+  "gold_modules": [
+   "fastapi.openapi.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.openapi.utils.get_openapi_security_definitions"
+  ],
+  "gold_node_rule": {
+   "fastapi.openapi.utils.get_openapi_security_definitions": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_9753": {
+  "repo": "fastapi",
+  "graph": "fastapi_aee8e78078e8a7f2736d3cab7a1cb7197356951c",
+  "files": [
+   "fastapi/dependencies/models.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/models.py": "fastapi.dependencies.models"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.models"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.models.Dependant._unwrapped_call"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.models.Dependant._unwrapped_call": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14430": {
+  "repo": "fastapi",
+  "graph": "fastapi_cff2236dacb7aedcaf2d2de0873cfbc9bb2b897a",
+  "files": [
+   "fastapi/_compat/v2.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/_compat/v2.py": "fastapi._compat.v2"
+  },
+  "gold_modules": [
+   "fastapi._compat.v2"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.v2.serialize_sequence_value"
+  ],
+  "gold_node_rule": {
+   "fastapi._compat.v2.serialize_sequence_value": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_5077": {
+  "repo": "fastapi",
+  "graph": "fastapi_930b27e5fa32ce150ddcea61f0c913435ae71c83",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.get_typed_return_annotation",
+   "fastapi.dependencies.utils.get_typed_signature"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.get_typed_signature": "removed",
+   "fastapi.dependencies.utils.get_typed_return_annotation": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.dependencies.utils.get_typed_return_annotation",
+   "fastapi.dependencies.utils.get_typed_signature"
+  ]
+ },
+ "fastapi_9555": {
+  "repo": "fastapi",
+  "graph": "fastapi_4976568fc7cb7501729d8f84d946cde1e91299cd",
+  "files": [
+   "fastapi/dependencies/models.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/models.py": "fastapi.dependencies.models"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.models"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.models.Dependant.is_async_gen_callable",
+   "fastapi.dependencies.models.Dependant.is_coroutine_callable",
+   "fastapi.dependencies.models.Dependant.is_gen_callable"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.models.Dependant.is_gen_callable": "removed",
+   "fastapi.dependencies.models.Dependant.is_async_gen_callable": "removed",
+   "fastapi.dependencies.models.Dependant.is_coroutine_callable": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.dependencies.models.Dependant.is_coroutine_callable"
+  ]
+ },
+ "fastapi_14361": {
+  "repo": "fastapi",
+  "graph": "fastapi_5265c4f5cb4d8fb4fb5015bccf1a6de8f3fc6044",
+  "files": [
+   "fastapi/_compat/v2.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/_compat/v2.py": "fastapi._compat.v2"
+  },
+  "gold_modules": [
+   "fastapi._compat.v2"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.v2._remap_definitions_and_field_mappings"
+  ],
+  "gold_node_rule": {
+   "fastapi._compat.v2._remap_definitions_and_field_mappings": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_13207": {
+  "repo": "fastapi",
+  "graph": "fastapi_5126e099bdda51f261fd5a101b5f914991d31897",
+  "files": [
+   "fastapi/_compat/v2.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/_compat/v2.py": "fastapi._compat.v2"
+  },
+  "gold_modules": [
+   "fastapi._compat.v2"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.v2.get_definitions",
+   "fastapi._compat.v2.get_schema_from_model_field"
+  ],
+  "gold_node_rule": {
+   "fastapi._compat.v2.get_schema_from_model_field": "removed",
+   "fastapi._compat.v2.get_definitions": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi._compat.v2.get_definitions",
+   "fastapi._compat.v2.get_schema_from_model_field"
+  ]
+ },
+ "fastapi_14360": {
+  "repo": "fastapi",
+  "graph": "fastapi_eead41bf4cf8587b4d86091dd3eabbb85796e717",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.request_params_to_args"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.request_params_to_args": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14356": {
+  "repo": "fastapi",
+  "graph": "fastapi_6cf40df24d1d199fd25d034fc87fcae284fc23a2",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.request_params_to_args"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.request_params_to_args": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_5624": {
+  "repo": "fastapi",
+  "graph": "fastapi_c6487ed632056e450d844846a1b63be551a3cbc6",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.get_dependant"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.get_dependant": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14419": {
+  "repo": "fastapi",
+  "graph": "fastapi_63d7a2b9978258d13dfc22664e60fc2110d30e20",
+  "files": [
+   "fastapi/dependencies/models.py",
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/models.py": "fastapi.dependencies.models",
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.models",
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.models.Dependant.cache_key",
+   "fastapi.dependencies.utils.get_dependant",
+   "fastapi.dependencies.utils.get_parameterless_sub_dependant"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.get_parameterless_sub_dependant": "removed",
+   "fastapi.dependencies.utils.get_dependant": "removed",
+   "fastapi.dependencies.models.Dependant.cache_key": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.dependencies.utils.get_dependant",
+   "fastapi.dependencies.utils.get_parameterless_sub_dependant"
+  ]
+ },
+ "fastapi_14301": {
+  "repo": "fastapi",
+  "graph": "fastapi_972a967d5d3fa24d450637c36c6b7ad1f1d8c1b6",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.get_parameterless_sub_dependant"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.get_parameterless_sub_dependant": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14262": {
+  "repo": "fastapi",
+  "graph": "fastapi_425a4c5bb1d1a8e00007e82e5188fc4d30585767",
+  "files": [
+   "docs_src/dependencies/tutorial008e.py",
+   "docs_src/dependencies/tutorial008e_an.py",
+   "docs_src/dependencies/tutorial008e_an_py39.py",
+   "fastapi/dependencies/models.py",
+   "fastapi/dependencies/utils.py",
+   "fastapi/exceptions.py",
+   "fastapi/param_functions.py",
+   "fastapi/params.py",
+   "fastapi/routing.py",
+   "fastapi/types.py"
+  ],
+  "new_files": [
+   "docs_src/dependencies/tutorial008e.py",
+   "docs_src/dependencies/tutorial008e_an.py",
+   "docs_src/dependencies/tutorial008e_an_py39.py"
+  ],
+  "file_modules": {
+   "fastapi/dependencies/models.py": "fastapi.dependencies.models",
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils",
+   "fastapi/exceptions.py": "fastapi.exceptions",
+   "fastapi/param_functions.py": "fastapi.param_functions",
+   "fastapi/params.py": "fastapi.params",
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.models",
+   "fastapi.dependencies.utils",
+   "fastapi.exceptions",
+   "fastapi.param_functions",
+   "fastapi.params",
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.models.Dependant.__post_init__",
+   "fastapi.dependencies.utils.get_dependant",
+   "fastapi.dependencies.utils.get_flat_dependant",
+   "fastapi.dependencies.utils.is_async_gen_callable",
+   "fastapi.dependencies.utils.is_coroutine_callable",
+   "fastapi.dependencies.utils.is_gen_callable",
+   "fastapi.exceptions.ValidationException",
+   "fastapi.param_functions.Depends",
+   "fastapi.routing.APIRoute.__init__",
+   "fastapi.routing.APIWebSocketRoute.__init__",
+   "fastapi.routing.request_response",
+   "fastapi.routing.websocket_session"
+  ],
+  "gold_node_rule": {
+   "fastapi.param_functions.Depends": "removed",
+   "fastapi.exceptions.ValidationException": "context",
+   "fastapi.routing.request_response": "removed",
+   "fastapi.routing.websocket_session": "removed",
+   "fastapi.routing.APIWebSocketRoute.__init__": "removed",
+   "fastapi.routing.APIRoute.__init__": "removed",
+   "fastapi.dependencies.utils.get_flat_dependant": "removed",
+   "fastapi.dependencies.utils.get_dependant": "removed",
+   "fastapi.dependencies.utils.is_coroutine_callable": "removed",
+   "fastapi.dependencies.utils.is_async_gen_callable": "removed",
+   "fastapi.dependencies.utils.is_gen_callable": "removed",
+   "fastapi.dependencies.models.Dependant.__post_init__": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.dependencies.models.Dependant.__post_init__",
+   "fastapi.dependencies.utils.is_coroutine_callable",
+   "fastapi.dependencies.utils.is_gen_callable",
+   "fastapi.param_functions.Depends",
+   "fastapi.routing.APIRoute.__init__",
+   "fastapi.routing.APIWebSocketRoute.__init__",
+   "fastapi.routing.request_response",
+   "fastapi.routing.websocket_session"
+  ]
+ },
+ "fastapi_14266": {
+  "repo": "fastapi",
+  "graph": "fastapi_2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.get_dependant"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.get_dependant": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.dependencies.utils.get_dependant"
+  ]
+ },
+ "fastapi_14246": {
+  "repo": "fastapi",
+  "graph": "fastapi_7132a690461c2367f22556eb87c2b5eb7d9cfb45",
+  "files": [
+   "fastapi/_compat/v2.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/_compat/v2.py": "fastapi._compat.v2"
+  },
+  "gold_modules": [
+   "fastapi._compat.v2"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.v2.get_definitions"
+  ],
+  "gold_node_rule": {
+   "fastapi._compat.v2.get_definitions": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14186": {
+  "repo": "fastapi",
+  "graph": "fastapi_6e49dc029541aaa896fa63c47647ccd3f066df67",
+  "files": [
+   "fastapi/_compat/__init__.py",
+   "fastapi/_compat/main.py",
+   "fastapi/_compat/may_v1.py",
+   "fastapi/_compat/shared.py",
+   "fastapi/_compat/v1.py",
+   "fastapi/_compat/v2.py",
+   "fastapi/dependencies/utils.py",
+   "fastapi/encoders.py",
+   "fastapi/temp_pydantic_v1_params.py",
+   "fastapi/utils.py"
+  ],
+  "new_files": [
+   "fastapi/_compat/may_v1.py"
+  ],
+  "file_modules": {
+   "fastapi/_compat/main.py": "fastapi._compat.main",
+   "fastapi/_compat/shared.py": "fastapi._compat.shared",
+   "fastapi/_compat/v1.py": "fastapi._compat.v1",
+   "fastapi/_compat/v2.py": "fastapi._compat.v2",
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils",
+   "fastapi/encoders.py": "fastapi.encoders",
+   "fastapi/temp_pydantic_v1_params.py": "fastapi.temp_pydantic_v1_params",
+   "fastapi/utils.py": "fastapi.utils"
+  },
+  "gold_modules": [
+   "fastapi._compat.main",
+   "fastapi._compat.shared",
+   "fastapi._compat.v1",
+   "fastapi._compat.v2",
+   "fastapi.dependencies.utils",
+   "fastapi.encoders",
+   "fastapi.temp_pydantic_v1_params",
+   "fastapi.utils"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.main._get_model_config",
+   "fastapi._compat.main._is_error_wrapper",
+   "fastapi._compat.main._is_model_class",
+   "fastapi._compat.main._is_model_field",
+   "fastapi._compat.main._is_undefined",
+   "fastapi._compat.main._model_dump",
+   "fastapi._compat.main._model_rebuild",
+   "fastapi._compat.main.copy_field_info",
+   "fastapi._compat.main.create_body_model",
+   "fastapi._compat.main.get_annotation_from_field_info",
+   "fastapi._compat.main.get_cached_model_fields",
+   "fastapi._compat.main.get_compat_model_name_map",
+   "fastapi._compat.main.get_definitions",
+   "fastapi._compat.main.get_schema_from_model_field",
+   "fastapi._compat.main.is_bytes_field",
+   "fastapi._compat.main.is_bytes_sequence_field",
+   "fastapi._compat.main.is_scalar_field",
+   "fastapi._compat.main.is_scalar_sequence_field",
+   "fastapi._compat.main.is_sequence_field",
+   "fastapi._compat.main.serialize_sequence_value",
+   "fastapi._compat.shared._annotation_is_complex",
+   "fastapi._compat.shared.annotation_is_pydantic_v1",
+   "fastapi._compat.v1._normalize_errors",
+   "fastapi._compat.v1._regenerate_error_with_loc",
+   "fastapi._compat.v2.ModelField.validate",
+   "fastapi.dependencies.utils._validate_value_with_model_field",
+   "fastapi.dependencies.utils.analyze_param",
+   "fastapi.encoders.jsonable_encoder",
+   "fastapi.utils.create_cloned_field",
+   "fastapi.utils.create_model_field"
+  ],
+  "gold_node_rule": {
+   "fastapi.encoders.jsonable_encoder": "removed",
+   "fastapi.utils.create_model_field": "removed",
+   "fastapi.utils.create_cloned_field": "context",
+   "fastapi._compat.main.get_cached_model_fields": "removed",
+   "fastapi._compat.main._is_undefined": "removed",
+   "fastapi._compat.main._get_model_config": "removed",
+   "fastapi._compat.main._model_dump": "removed",
+   "fastapi._compat.main._is_error_wrapper": "removed",
+   "fastapi._compat.main.copy_field_info": "removed",
+   "fastapi._compat.main.create_body_model": "removed",
+   "fastapi._compat.main.get_annotation_from_field_info": "removed",
+   "fastapi._compat.main.is_bytes_field": "removed",
+   "fastapi._compat.main.is_bytes_sequence_field": "removed",
+   "fastapi._compat.main.is_scalar_field": "removed",
+   "fastapi._compat.main.is_scalar_sequence_field": "removed",
+   "fastapi._compat.main.is_sequence_field": "removed",
+   "fastapi._compat.main.serialize_sequence_value": "removed",
+   "fastapi._compat.main._model_rebuild": "removed",
+   "fastapi._compat.main.get_compat_model_name_map": "removed",
+   "fastapi._compat.main.get_definitions": "removed",
+   "fastapi._compat.main.get_schema_from_model_field": "removed",
+   "fastapi._compat.main._is_model_field": "removed",
+   "fastapi._compat.main._is_model_class": "removed",
+   "fastapi._compat.v1._normalize_errors": "removed",
+   "fastapi._compat.v1._regenerate_error_with_loc": "removed",
+   "fastapi._compat.v2.ModelField.validate": "removed",
+   "fastapi._compat.shared._annotation_is_complex": "removed",
+   "fastapi._compat.shared.annotation_is_pydantic_v1": "removed",
+   "fastapi.dependencies.utils.analyze_param": "removed",
+   "fastapi.dependencies.utils._validate_value_with_model_field": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi._compat.main._get_model_config",
+   "fastapi._compat.main._model_dump",
+   "fastapi._compat.main._model_rebuild",
+   "fastapi._compat.main.copy_field_info",
+   "fastapi._compat.main.get_annotation_from_field_info",
+   "fastapi._compat.main.get_cached_model_fields",
+   "fastapi._compat.main.get_definitions",
+   "fastapi._compat.main.get_schema_from_model_field",
+   "fastapi._compat.main.is_bytes_field",
+   "fastapi._compat.main.is_bytes_sequence_field",
+   "fastapi._compat.main.is_scalar_field",
+   "fastapi._compat.main.is_scalar_sequence_field",
+   "fastapi._compat.main.is_sequence_field",
+   "fastapi._compat.main.serialize_sequence_value"
+  ]
+ },
+ "fastapi_9425": {
+  "repo": "fastapi",
+  "graph": "fastapi_0bdc3ca3732e3742e094bea2b320e9774659ac38",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.get_typed_annotation"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils.get_typed_annotation": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_13713": {
+  "repo": "fastapi",
+  "graph": "fastapi_5c1f87c56387a96dbdddb2b1c4ec9ba48dcebc4e",
+  "files": [
+   "fastapi/applications.py",
+   "fastapi/openapi/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/applications.py": "fastapi.applications",
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils"
+  },
+  "gold_modules": [
+   "fastapi.applications",
+   "fastapi.openapi.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.applications.FastAPI.__init__",
+   "fastapi.applications.FastAPI.openapi",
+   "fastapi.openapi.utils.get_openapi"
+  ],
+  "gold_node_rule": {
+   "fastapi.applications.FastAPI.__init__": "context",
+   "fastapi.applications.FastAPI.openapi": "context",
+   "fastapi.openapi.utils.get_openapi": "context"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.applications.FastAPI.__init__",
+   "fastapi.openapi.utils.get_openapi"
+  ]
+ },
+ "fastapi_14077": {
+  "repo": "fastapi",
+  "graph": "fastapi_16d75d90eb96976a57b94cc24e4018859cd54c4d",
+  "files": [
+   "docs_src/handling_errors/tutorial005.py",
+   "fastapi/exception_handlers.py",
+   "fastapi/openapi/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "docs_src/handling_errors/tutorial005.py": "handling_errors.tutorial005",
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils"
+  },
+  "gold_modules": [
+   "fastapi.openapi.utils",
+   "handling_errors.tutorial005"
+  ],
+  "gold_nodes": [
+   "fastapi.openapi.utils.get_openapi_path"
+  ],
+  "gold_node_rule": {
+   "fastapi.openapi.utils.get_openapi_path": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3718": {
+  "repo": "rich",
+  "graph": "rich_7d36119f8378b36129502c3281a7faffef837e02",
+  "files": [
+   "rich/panel.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/panel.py": "rich.panel"
+  },
+  "gold_modules": [
+   "rich.panel"
+  ],
+  "gold_nodes": [
+   "rich.panel.Panel.__rich_console__"
+  ],
+  "gold_node_rule": {
+   "rich.panel.Panel.__rich_console__": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3934": {
+  "repo": "rich",
+  "graph": "rich_6764b24739b580c0c32ff5ef0b971ed4cfcf4f75",
+  "files": [
+   "rich/live.py",
+   "rich/live_render.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/live.py": "rich.live",
+   "rich/live_render.py": "rich.live_render"
+  },
+  "gold_modules": [
+   "rich.live",
+   "rich.live_render"
+  ],
+  "gold_nodes": [
+   "rich.live.Live.stop",
+   "rich.live_render.LiveRender.set_renderable"
+  ],
+  "gold_node_rule": {
+   "rich.live_render.LiveRender.set_renderable": "context",
+   "rich.live.Live.stop": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.live_render.LiveRender.set_renderable"
+  ]
+ },
+ "rich_3953": {
+  "repo": "rich",
+  "graph": "rich_1d402e0c59f8765e420a5a4440eb2fca7465d1ae",
+  "files": [
+   "rich/cells.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/cells.py": "rich.cells"
+  },
+  "gold_modules": [
+   "rich.cells"
+  ],
+  "gold_nodes": [
+   "rich.cells._cell_len",
+   "rich.cells.get_character_cell_size"
+  ],
+  "gold_node_rule": {
+   "rich.cells.get_character_cell_size": "removed",
+   "rich.cells._cell_len": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.cells.get_character_cell_size"
+  ]
+ },
+ "rich_3944": {
+  "repo": "rich",
+  "graph": "rich_36fe3f7ca9becca4777861d5e6e625f5a4a37545",
+  "files": [
+   "rich/cells.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/cells.py": "rich.cells"
+  },
+  "gold_modules": [
+   "rich.cells"
+  ],
+  "gold_nodes": [
+   "rich.cells.get_character_cell_size"
+  ],
+  "gold_node_rule": {
+   "rich.cells.get_character_cell_size": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3942": {
+  "repo": "rich",
+  "graph": "rich_c595fa95068dd2c5095d25446b2f0571bc0b3995",
+  "files": [
+   "rich/default_styles.py",
+   "rich/markdown.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/markdown.py": "rich.markdown"
+  },
+  "gold_modules": [
+   "rich.markdown"
+  ],
+  "gold_nodes": [
+   "rich.markdown.Heading",
+   "rich.markdown.Heading.__rich_console__",
+   "rich.markdown.HorizontalRule.__rich_console__",
+   "rich.markdown.TableElement.__rich_console__"
+  ],
+  "gold_node_rule": {
+   "rich.markdown.Heading": "context",
+   "rich.markdown.Heading.__rich_console__": "removed",
+   "rich.markdown.HorizontalRule.__rich_console__": "removed",
+   "rich.markdown.TableElement.__rich_console__": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.markdown.Heading",
+   "rich.markdown.Heading.__rich_console__"
+  ]
+ },
+ "rich_3938": {
+  "repo": "rich",
+  "graph": "rich_05ff970926cbd0b5d0acb6fc18cdbd1fc971e582",
+  "files": [
+   "rich/console.py",
+   "rich/segment.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/console.py": "rich.console",
+   "rich/segment.py": "rich.segment"
+  },
+  "gold_modules": [
+   "rich.console",
+   "rich.segment"
+  ],
+  "gold_nodes": [
+   "rich.console.Console.print",
+   "rich.segment.Segment"
+  ],
+  "gold_node_rule": {
+   "rich.console.Console.print": "removed",
+   "rich.segment.Segment": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3882": {
+  "repo": "rich",
+  "graph": "rich_4d6d631a3d2deddf8405522d4b8c976a6d35726c",
+  "files": [
+   "rich/prompt.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/prompt.py": "rich.prompt"
+  },
+  "gold_modules": [
+   "rich.prompt"
+  ],
+  "gold_nodes": [
+   "rich.prompt.PromptBase.on_validate_error"
+  ],
+  "gold_node_rule": {
+   "rich.prompt.PromptBase.on_validate_error": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3894": {
+  "repo": "rich",
+  "graph": "rich_4d6d631a3d2deddf8405522d4b8c976a6d35726c",
+  "files": [
+   "rich/_inspect.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/_inspect.py": "rich._inspect"
+  },
+  "gold_modules": [
+   "rich._inspect"
+  ],
+  "gold_nodes": [
+   "rich._inspect.Inspect._get_signature"
+  ],
+  "gold_node_rule": {
+   "rich._inspect.Inspect._get_signature": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3935": {
+  "repo": "rich",
+  "graph": "rich_fe55a131c2780fa856464ad04d7d6dc8a1079b72",
+  "files": [
+   "rich/table.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/table.py": "rich.table"
+  },
+  "gold_modules": [
+   "rich.table"
+  ],
+  "gold_nodes": [
+   "rich.table.Table.__rich_console__",
+   "rich.table.Table._calculate_column_widths",
+   "rich.table.Table._get_padding_width",
+   "rich.table.Table._render"
+  ],
+  "gold_node_rule": {
+   "rich.table.Table.__rich_console__": "context",
+   "rich.table.Table._calculate_column_widths": "context",
+   "rich.table.Table._get_padding_width": "removed",
+   "rich.table.Table._render": "context"
+  },
+  "gold_node_ambiguous": [
+   "rich.table.Table.__rich_console__"
+  ]
+ },
+ "rich_3905": {
+  "repo": "rich",
+  "graph": "rich_96dd4b60e3a7c647c43a85ad375afa690b3bb85b",
+  "files": [
+   "rich/progress.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/progress.py": "rich.progress"
+  },
+  "gold_modules": [
+   "rich.progress"
+  ],
+  "gold_nodes": [
+   "rich.progress.Progress.stop"
+  ],
+  "gold_node_rule": {
+   "rich.progress.Progress.stop": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3930": {
+  "repo": "rich",
+  "graph": "rich_53757bc234cf18977cade41a5b64f3abaccb0b85",
+  "files": [
+   "rich/__main__.py",
+   "rich/_cell_widths.py",
+   "rich/_unicode_data/__init__.py",
+   "rich/_unicode_data/_versions.py",
+   "rich/_unicode_data/unicode10-0-0.py",
+   "rich/_unicode_data/unicode11-0-0.py",
+   "rich/_unicode_data/unicode12-0-0.py",
+   "rich/_unicode_data/unicode12-1-0.py",
+   "rich/_unicode_data/unicode13-0-0.py",
+   "rich/_unicode_data/unicode14-0-0.py",
+   "rich/_unicode_data/unicode15-0-0.py",
+   "rich/_unicode_data/unicode15-1-0.py",
+   "rich/_unicode_data/unicode16-0-0.py",
+   "rich/_unicode_data/unicode17-0-0.py",
+   "rich/_unicode_data/unicode4-1-0.py",
+   "rich/_unicode_data/unicode5-0-0.py",
+   "rich/_unicode_data/unicode5-1-0.py",
+   "rich/_unicode_data/unicode5-2-0.py",
+   "rich/_unicode_data/unicode6-0-0.py",
+   "rich/_unicode_data/unicode6-1-0.py",
+   "rich/_unicode_data/unicode6-2-0.py",
+   "rich/_unicode_data/unicode6-3-0.py",
+   "rich/_unicode_data/unicode7-0-0.py",
+   "rich/_unicode_data/unicode8-0-0.py",
+   "rich/_unicode_data/unicode9-0-0.py",
+   "rich/cells.py"
+  ],
+  "new_files": [
+   "rich/_unicode_data/__init__.py",
+   "rich/_unicode_data/_versions.py",
+   "rich/_unicode_data/unicode10-0-0.py",
+   "rich/_unicode_data/unicode11-0-0.py",
+   "rich/_unicode_data/unicode12-0-0.py",
+   "rich/_unicode_data/unicode12-1-0.py",
+   "rich/_unicode_data/unicode13-0-0.py",
+   "rich/_unicode_data/unicode14-0-0.py",
+   "rich/_unicode_data/unicode15-0-0.py",
+   "rich/_unicode_data/unicode15-1-0.py",
+   "rich/_unicode_data/unicode16-0-0.py",
+   "rich/_unicode_data/unicode17-0-0.py",
+   "rich/_unicode_data/unicode4-1-0.py",
+   "rich/_unicode_data/unicode5-0-0.py",
+   "rich/_unicode_data/unicode5-1-0.py",
+   "rich/_unicode_data/unicode5-2-0.py",
+   "rich/_unicode_data/unicode6-0-0.py",
+   "rich/_unicode_data/unicode6-1-0.py",
+   "rich/_unicode_data/unicode6-2-0.py",
+   "rich/_unicode_data/unicode6-3-0.py",
+   "rich/_unicode_data/unicode7-0-0.py",
+   "rich/_unicode_data/unicode8-0-0.py",
+   "rich/_unicode_data/unicode9-0-0.py"
+  ],
+  "file_modules": {
+   "rich/__main__.py": "rich.__main__",
+   "rich/cells.py": "rich.cells"
+  },
+  "gold_modules": [
+   "rich.__main__",
+   "rich.cells"
+  ],
+  "gold_nodes": [
+   "rich.cells.cached_cell_len",
+   "rich.cells.cell_len",
+   "rich.cells.chop_cells",
+   "rich.cells.get_character_cell_size",
+   "rich.cells.set_cell_size"
+  ],
+  "gold_node_rule": {
+   "rich.cells.cached_cell_len": "removed",
+   "rich.cells.cell_len": "removed",
+   "rich.cells.get_character_cell_size": "removed",
+   "rich.cells.set_cell_size": "removed",
+   "rich.cells.chop_cells": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.cells.cell_len",
+   "rich.cells.set_cell_size"
+  ]
+ },
+ "httpx_3672": {
+  "repo": "httpx",
+  "graph": "httpx_4acf5c2c37714cc63b5cf71b3e284fca83c90311",
+  "files": [
+   "src/ahttpx/_parsers.py",
+   "src/ahttpx/_pool.py",
+   "src/ahttpx/_server.py",
+   "src/httpx/_network.py",
+   "src/httpx/_parsers.py",
+   "src/httpx/_pool.py",
+   "src/httpx/_server.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/ahttpx/_parsers.py": "ahttpx._parsers",
+   "src/ahttpx/_pool.py": "ahttpx._pool",
+   "src/ahttpx/_server.py": "ahttpx._server",
+   "src/httpx/_network.py": "httpx._network",
+   "src/httpx/_parsers.py": "httpx._parsers",
+   "src/httpx/_pool.py": "httpx._pool",
+   "src/httpx/_server.py": "httpx._server"
+  },
+  "gold_modules": [
+   "ahttpx._parsers",
+   "ahttpx._pool",
+   "ahttpx._server",
+   "httpx._network",
+   "httpx._parsers",
+   "httpx._pool",
+   "httpx._server"
+  ],
+  "gold_nodes": [
+   "ahttpx._parsers.HTTPParser.__init__",
+   "ahttpx._parsers.HTTPParser.is_idle",
+   "httpx._network.NetworkServer.__exit__",
+   "httpx._network.NetworkServer.__init__",
+   "httpx._network.NetworkServer._serve",
+   "httpx._network.NetworkStream.__repr__",
+   "httpx._parsers.HTTPParser.complete",
+   "httpx._parsers.HTTPParser.is_idle",
+   "httpx._pool.Connection._complete",
+   "httpx._pool.Connection.send",
+   "httpx._server.HTTPConnection._complete",
+   "httpx._server.HTTPConnection.handle_requests",
+   "httpx._server.HTTPServer.wait"
+  ],
+  "gold_node_rule": {
+   "httpx._network.NetworkStream.__repr__": "context",
+   "httpx._network.NetworkServer.__init__": "removed",
+   "httpx._network.NetworkServer.__exit__": "context",
+   "httpx._network.NetworkServer._serve": "context",
+   "httpx._parsers.HTTPParser.complete": "removed",
+   "httpx._parsers.HTTPParser.is_idle": "context",
+   "httpx._server.HTTPConnection.handle_requests": "removed",
+   "httpx._server.HTTPConnection._complete": "removed",
+   "httpx._server.HTTPServer.wait": "removed",
+   "httpx._pool.Connection.send": "removed",
+   "httpx._pool.Connection._complete": "removed",
+   "ahttpx._parsers.HTTPParser.__init__": "context",
+   "ahttpx._parsers.HTTPParser.is_idle": "context"
+  },
+  "gold_node_ambiguous": [
+   "ahttpx._parsers.HTTPParser.is_idle",
+   "httpx._network.NetworkStream.__repr__",
+   "httpx._parsers.HTTPParser.complete",
+   "httpx._parsers.HTTPParser.is_idle",
+   "httpx._pool.Connection._complete",
+   "httpx._server.HTTPConnection._complete"
+  ]
+ },
+ "fastapi_14791": {
+  "repo": "fastapi",
+  "graph": "fastapi_08924400c2c75533685148b029defcf6913f1def",
+  "files": [
+   "fastapi/openapi/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils"
+  },
+  "gold_modules": [
+   "fastapi.openapi.utils"
+  ],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "fastapi_15800": {
+  "repo": "fastapi",
+  "graph": "fastapi_f1d750fddad90e2faad6c3cc5c85c7687b787e89",
+  "files": [
+   "docs_src/frontend/tutorial001_py310.py",
+   "docs_src/frontend/tutorial002_py310.py",
+   "docs_src/frontend/tutorial003_py310.py",
+   "docs_src/frontend/tutorial004_py310.py",
+   "docs_src/frontend/tutorial005_py310.py",
+   "docs_src/frontend/tutorial006_py310.py",
+   "fastapi/applications.py",
+   "fastapi/routing.py"
+  ],
+  "new_files": [
+   "docs_src/frontend/tutorial001_py310.py",
+   "docs_src/frontend/tutorial002_py310.py",
+   "docs_src/frontend/tutorial003_py310.py",
+   "docs_src/frontend/tutorial004_py310.py",
+   "docs_src/frontend/tutorial005_py310.py",
+   "docs_src/frontend/tutorial006_py310.py"
+  ],
+  "file_modules": {
+   "fastapi/applications.py": "fastapi.applications",
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.applications",
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.applications.FastAPI.api_route",
+   "fastapi.routing.APIRouter",
+   "fastapi.routing.APIRouter.__init__",
+   "fastapi.routing.APIRouter.route",
+   "fastapi.routing._IncludedRouter._build_effective_context",
+   "fastapi.routing._RouterIncludeContext.path_for",
+   "fastapi.routing._get_fastapi_scope",
+   "fastapi.routing._get_scope_effective_route_context"
+  ],
+  "gold_node_rule": {
+   "fastapi.applications.FastAPI.api_route": "context",
+   "fastapi.routing._get_fastapi_scope": "context",
+   "fastapi.routing._get_scope_effective_route_context": "context",
+   "fastapi.routing._RouterIncludeContext.path_for": "removed",
+   "fastapi.routing._IncludedRouter._build_effective_context": "context",
+   "fastapi.routing.APIRouter": "context",
+   "fastapi.routing.APIRouter.__init__": "context",
+   "fastapi.routing.APIRouter.route": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_15785": {
+  "repo": "fastapi",
+  "graph": "fastapi_202b2d2f5f331db9102b5dbcef071a9e09bed10e",
+  "files": [
+   "fastapi/openapi/utils.py",
+   "fastapi/routing.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils",
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.openapi.utils",
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.openapi.utils._get_api_route_for_openapi",
+   "fastapi.openapi.utils.get_fields_from_routes",
+   "fastapi.openapi.utils.get_openapi",
+   "fastapi.routing._IncludedRouter",
+   "fastapi.routing._iter_routes_with_context"
+  ],
+  "gold_node_rule": {
+   "fastapi.routing._IncludedRouter": "context",
+   "fastapi.routing._iter_routes_with_context": "context",
+   "fastapi.openapi.utils._get_api_route_for_openapi": "removed",
+   "fastapi.openapi.utils.get_fields_from_routes": "removed",
+   "fastapi.openapi.utils.get_openapi": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.openapi.utils.get_fields_from_routes",
+   "fastapi.openapi.utils.get_openapi",
+   "fastapi.routing._IncludedRouter"
+  ]
+ },
+ "fastapi_14371": {
+  "repo": "fastapi",
+  "graph": "fastapi_3fe6522aaed4d36d6a38175a4a8137ee0fc62451",
+  "files": [
+   "fastapi/_compat/v2.py",
+   "fastapi/dependencies/utils.py",
+   "fastapi/openapi/utils.py",
+   "fastapi/params.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/_compat/v2.py": "fastapi._compat.v2",
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils",
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils",
+   "fastapi/params.py": "fastapi.params"
+  },
+  "gold_modules": [
+   "fastapi._compat.v2",
+   "fastapi.dependencies.utils",
+   "fastapi.openapi.utils",
+   "fastapi.params"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.v2.ModelField",
+   "fastapi._compat.v2.get_schema_from_model_field",
+   "fastapi.dependencies.utils._get_multidict_value",
+   "fastapi.dependencies.utils.get_body_field",
+   "fastapi.dependencies.utils.request_params_to_args",
+   "fastapi.openapi.utils._get_openapi_operation_parameters",
+   "fastapi.params.Param.__init__"
+  ],
+  "gold_node_rule": {
+   "fastapi.params.Param.__init__": "context",
+   "fastapi.dependencies.utils._get_multidict_value": "removed",
+   "fastapi.dependencies.utils.request_params_to_args": "removed",
+   "fastapi.dependencies.utils.get_body_field": "context",
+   "fastapi._compat.v2.ModelField": "context",
+   "fastapi._compat.v2.get_schema_from_model_field": "removed",
+   "fastapi.openapi.utils._get_openapi_operation_parameters": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.params.Param.__init__"
+  ]
+ },
+ "fastapi_14605": {
+  "repo": "fastapi",
+  "graph": "fastapi_6b53786f626db95a42fd0f66afd360bab161f4b1",
+  "files": [
+   "fastapi/dependencies/utils.py",
+   "fastapi/exceptions.py",
+   "fastapi/openapi/utils.py",
+   "fastapi/params.py",
+   "fastapi/routing.py",
+   "fastapi/temp_pydantic_v1_params.py",
+   "fastapi/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils",
+   "fastapi/exceptions.py": "fastapi.exceptions",
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils",
+   "fastapi/params.py": "fastapi.params",
+   "fastapi/routing.py": "fastapi.routing",
+   "fastapi/temp_pydantic_v1_params.py": "fastapi.temp_pydantic_v1_params",
+   "fastapi/utils.py": "fastapi.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils",
+   "fastapi.exceptions",
+   "fastapi.openapi.utils",
+   "fastapi.params",
+   "fastapi.routing",
+   "fastapi.temp_pydantic_v1_params",
+   "fastapi.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.get_dependant",
+   "fastapi.exceptions.RequestValidationError.__init__",
+   "fastapi.openapi.utils.generate_operation_id",
+   "fastapi.params.Param.__init__",
+   "fastapi.routing.APIRoute.__init__",
+   "fastapi.temp_pydantic_v1_params.Param.__init__",
+   "fastapi.utils.generate_operation_id_for_path"
+  ],
+  "gold_node_rule": {
+   "fastapi.utils.generate_operation_id_for_path": "removed",
+   "fastapi.routing.APIRoute.__init__": "removed",
+   "fastapi.exceptions.RequestValidationError.__init__": "context",
+   "fastapi.temp_pydantic_v1_params.Param.__init__": "removed",
+   "fastapi.params.Param.__init__": "removed",
+   "fastapi.dependencies.utils.get_dependant": "removed",
+   "fastapi.openapi.utils.generate_operation_id": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.exceptions.RequestValidationError.__init__",
+   "fastapi.params.Param.__init__",
+   "fastapi.temp_pydantic_v1_params.Param.__init__"
+  ]
+ },
+ "fastapi_15763": {
+  "repo": "fastapi",
+  "graph": "fastapi_9a9c4ad5d06f5fe8ee6775a5aeaa2f83c854f263",
+  "files": [
+   "fastapi/routing.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.routing.APIRouter.include_router"
+  ],
+  "gold_node_rule": {
+   "fastapi.routing.APIRouter.include_router": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14583": {
+  "repo": "fastapi",
+  "graph": "fastapi_6513d4daa16a536d17743de6a292f49bd06388a4",
+  "files": [
+   "fastapi/dependencies/utils.py",
+   "fastapi/routing.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils",
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils",
+   "fastapi.routing"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils.get_dependant",
+   "fastapi.routing.APIRoute.__init__"
+  ],
+  "gold_node_rule": {
+   "fastapi.routing.APIRoute.__init__": "context",
+   "fastapi.dependencies.utils.get_dependant": "context"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.dependencies.utils.get_dependant"
+  ]
+ },
+ "fastapi_15745": {
+  "repo": "fastapi",
+  "graph": "fastapi_016ab760faba1813ba235d5582a014a58bd2f417",
+  "files": [
+   "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+   "fastapi/applications.py",
+   "fastapi/openapi/utils.py",
+   "fastapi/routing.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "docs_src/path_operation_advanced_configuration/tutorial002_py310.py": "path_operation_advanced_configuration.tutorial002_py310",
+   "fastapi/applications.py": "fastapi.applications",
+   "fastapi/openapi/utils.py": "fastapi.openapi.utils",
+   "fastapi/routing.py": "fastapi.routing"
+  },
+  "gold_modules": [
+   "fastapi.applications",
+   "fastapi.openapi.utils",
+   "fastapi.routing",
+   "path_operation_advanced_configuration.tutorial002_py310"
+  ],
+  "gold_nodes": [
+   "fastapi.applications.FastAPI.__init__",
+   "fastapi.applications.FastAPI.openapi",
+   "fastapi.openapi.utils.generate_operation_id",
+   "fastapi.openapi.utils.generate_operation_summary",
+   "fastapi.openapi.utils.get_fields_from_routes",
+   "fastapi.openapi.utils.get_openapi",
+   "fastapi.openapi.utils.get_openapi_operation_metadata",
+   "fastapi.openapi.utils.get_openapi_path",
+   "fastapi.routing.APIRoute",
+   "fastapi.routing.APIRoute.__init__",
+   "fastapi.routing.APIRoute.get_route_handler",
+   "fastapi.routing.APIRouter.__init__",
+   "fastapi.routing.APIRouter.add_api_websocket_route",
+   "fastapi.routing.APIRouter.include_router",
+   "fastapi.routing.APIWebSocketRoute.matches",
+   "path_operation_advanced_configuration.tutorial002_py310.use_route_names_as_operation_ids"
+  ],
+  "gold_node_rule": {
+   "path_operation_advanced_configuration.tutorial002_py310.use_route_names_as_operation_ids": "removed",
+   "fastapi.routing.APIWebSocketRoute.matches": "removed",
+   "fastapi.routing.APIRoute": "context",
+   "fastapi.routing.APIRoute.__init__": "removed",
+   "fastapi.routing.APIRoute.get_route_handler": "removed",
+   "fastapi.routing.APIRouter.__init__": "context",
+   "fastapi.routing.APIRouter.add_api_websocket_route": "context",
+   "fastapi.routing.APIRouter.include_router": "removed",
+   "fastapi.applications.FastAPI.__init__": "context",
+   "fastapi.applications.FastAPI.openapi": "removed",
+   "fastapi.openapi.utils.generate_operation_id": "removed",
+   "fastapi.openapi.utils.generate_operation_summary": "removed",
+   "fastapi.openapi.utils.get_openapi_operation_metadata": "removed",
+   "fastapi.openapi.utils.get_openapi_path": "removed",
+   "fastapi.openapi.utils.get_fields_from_routes": "removed",
+   "fastapi.openapi.utils.get_openapi": "removed"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.applications.FastAPI.__init__",
+   "fastapi.openapi.utils.get_fields_from_routes",
+   "fastapi.routing.APIRoute.__init__",
+   "fastapi.routing.APIRoute.get_route_handler",
+   "fastapi.routing.APIRouter.__init__",
+   "fastapi.routing.APIRouter.add_api_websocket_route",
+   "fastapi.routing.APIRouter.include_router",
+   "fastapi.routing.APIWebSocketRoute.matches"
+  ]
+ },
+ "fastapi_14297": {
+  "repo": "fastapi",
+  "graph": "fastapi_3c54a8f07b70cdd40e3d81ea319e9fcccd2481d2",
+  "files": [
+   "fastapi/_compat/v2.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/_compat/v2.py": "fastapi._compat.v2"
+  },
+  "gold_modules": [
+   "fastapi._compat.v2"
+  ],
+  "gold_nodes": [
+   "fastapi._compat.v2.serialize_sequence_value"
+  ],
+  "gold_node_rule": {
+   "fastapi._compat.v2.serialize_sequence_value": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14303": {
+  "repo": "fastapi",
+  "graph": "fastapi_740ec2787b25e59f7aa9e3df1db09d4489c22718",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "fastapi_13537": {
+  "repo": "fastapi",
+  "graph": "fastapi_3b4b5ab8c819dce27fbaf0aa0a9c74b7f3255ec0",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "fastapi_14953": {
+  "repo": "fastapi",
+  "graph": "fastapi_d2c17b603d2f986d5f3800d3bf24acba8e1f485b",
+  "files": [
+   "docs_src/json_base64_bytes/tutorial001_py310.py",
+   "fastapi/_compat/v2.py",
+   "fastapi/datastructures.py",
+   "scripts/playwright/json_base64_bytes/image01.py"
+  ],
+  "new_files": [
+   "docs_src/json_base64_bytes/tutorial001_py310.py",
+   "scripts/playwright/json_base64_bytes/image01.py"
+  ],
+  "file_modules": {
+   "fastapi/_compat/v2.py": "fastapi._compat.v2",
+   "fastapi/datastructures.py": "fastapi.datastructures"
+  },
+  "gold_modules": [
+   "fastapi._compat.v2",
+   "fastapi.datastructures"
+  ],
+  "gold_nodes": [
+   "fastapi.datastructures.UploadFile.__get_pydantic_json_schema__"
+  ],
+  "gold_node_rule": {
+   "fastapi.datastructures.UploadFile.__get_pydantic_json_schema__": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_13786": {
+  "repo": "fastapi",
+  "graph": "fastapi_e2354a0a063f2fcb890ec568f1a98e136a39fd25",
+  "files": [
+   "docs_src/authentication_error_status_code/tutorial001_an.py",
+   "docs_src/authentication_error_status_code/tutorial001_an_py39.py",
+   "docs_src/security/tutorial003.py",
+   "docs_src/security/tutorial003_an.py",
+   "docs_src/security/tutorial003_an_py310.py",
+   "docs_src/security/tutorial003_an_py39.py",
+   "docs_src/security/tutorial003_py310.py",
+   "fastapi/security/api_key.py",
+   "fastapi/security/http.py",
+   "fastapi/security/oauth2.py",
+   "fastapi/security/open_id_connect_url.py"
+  ],
+  "new_files": [
+   "docs_src/authentication_error_status_code/tutorial001_an.py",
+   "docs_src/authentication_error_status_code/tutorial001_an_py39.py"
+  ],
+  "file_modules": {
+   "docs_src/security/tutorial003.py": "security.tutorial003",
+   "docs_src/security/tutorial003_an.py": "security.tutorial003_an",
+   "docs_src/security/tutorial003_an_py310.py": "security.tutorial003_an_py310",
+   "docs_src/security/tutorial003_an_py39.py": "security.tutorial003_an_py39",
+   "docs_src/security/tutorial003_py310.py": "security.tutorial003_py310",
+   "fastapi/security/api_key.py": "fastapi.security.api_key",
+   "fastapi/security/http.py": "fastapi.security.http",
+   "fastapi/security/oauth2.py": "fastapi.security.oauth2",
+   "fastapi/security/open_id_connect_url.py": "fastapi.security.open_id_connect_url"
+  },
+  "gold_modules": [
+   "fastapi.security.api_key",
+   "fastapi.security.http",
+   "fastapi.security.oauth2",
+   "fastapi.security.open_id_connect_url",
+   "security.tutorial003",
+   "security.tutorial003_an",
+   "security.tutorial003_an_py310",
+   "security.tutorial003_an_py39",
+   "security.tutorial003_py310"
+  ],
+  "gold_nodes": [
+   "fastapi.security.api_key.APIKeyBase",
+   "fastapi.security.api_key.APIKeyBase.check_api_key",
+   "fastapi.security.api_key.APIKeyCookie.__init__",
+   "fastapi.security.api_key.APIKeyHeader.__init__",
+   "fastapi.security.api_key.APIKeyQuery.__init__",
+   "fastapi.security.http.HTTPBase.__init__",
+   "fastapi.security.http.HTTPDigest"
+  ],
+  "gold_node_rule": {
+   "fastapi.security.api_key.APIKeyBase": "removed",
+   "fastapi.security.api_key.APIKeyBase.check_api_key": "removed",
+   "fastapi.security.api_key.APIKeyQuery.__init__": "removed",
+   "fastapi.security.api_key.APIKeyHeader.__init__": "removed",
+   "fastapi.security.api_key.APIKeyCookie.__init__": "removed",
+   "fastapi.security.http.HTTPBase.__init__": "removed",
+   "fastapi.security.http.HTTPDigest": "context"
+  },
+  "gold_node_ambiguous": [
+   "fastapi.security.api_key.APIKeyBase.check_api_key",
+   "fastapi.security.api_key.APIKeyCookie.__init__",
+   "fastapi.security.api_key.APIKeyHeader.__init__",
+   "fastapi.security.api_key.APIKeyQuery.__init__",
+   "fastapi.security.http.HTTPDigest"
+  ]
+ },
+ "fastapi_14616": {
+  "repo": "fastapi",
+  "graph": "fastapi_54f8aeeb9a15e4d5a12401ec5549840966df0087",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [
+   "fastapi.dependencies.utils._get_multidict_value"
+  ],
+  "gold_node_rule": {
+   "fastapi.dependencies.utils._get_multidict_value": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "fastapi_11194": {
+  "repo": "fastapi",
+  "graph": "fastapi_a7f2dbe976bf72703376f0cd04487bfc4a849f83",
+  "files": [
+   "fastapi/dependencies/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "fastapi/dependencies/utils.py": "fastapi.dependencies.utils"
+  },
+  "gold_modules": [
+   "fastapi.dependencies.utils"
+  ],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "requests_6757": {
+  "repo": "requests",
+  "graph": "requests_0e322af87745eff34caffe4df68456ebc20d9068",
+  "files": [
+   "src/requests/compat.py",
+   "src/requests/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/compat.py": "requests.compat",
+   "src/requests/utils.py": "requests.utils"
+  },
+  "gold_modules": [
+   "requests.compat",
+   "requests.utils"
+  ],
+  "gold_nodes": [
+   "requests.utils.super_len"
+  ],
+  "gold_node_rule": {
+   "requests.utils.super_len": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "requests_6629": {
+  "repo": "requests",
+  "graph": "requests_7a13c041dbef42f9f3feb14110f02626f6892e9a",
+  "files": [
+   "src/requests/exceptions.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/exceptions.py": "requests.exceptions"
+  },
+  "gold_modules": [
+   "requests.exceptions"
+  ],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "requests_6644": {
+  "repo": "requests",
+  "graph": "requests_382fc2c0c6c0ef0874bc65bc1175f97c073e5086",
+  "files": [
+   "src/requests/adapters.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/adapters.py": "requests.adapters"
+  },
+  "gold_modules": [
+   "requests.adapters"
+  ],
+  "gold_nodes": [
+   "requests.adapters.HTTPAdapter.request_url"
+  ],
+  "gold_node_rule": {
+   "requests.adapters.HTTPAdapter.request_url": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "requests_6589": {
+  "repo": "requests",
+  "graph": "requests_7a13c041dbef42f9f3feb14110f02626f6892e9a",
+  "files": [
+   "src/requests/utils.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/utils.py": "requests.utils"
+  },
+  "gold_modules": [
+   "requests.utils"
+  ],
+  "gold_nodes": [
+   "requests.utils.super_len"
+  ],
+  "gold_node_rule": {
+   "requests.utils.super_len": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "requests_6592": {
+  "repo": "requests",
+  "graph": "requests_0b4d494192de489701d3a2e32acef8fb5d3f042e",
+  "files": [
+   "src/requests/status_codes.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "src/requests/status_codes.py": "requests.status_codes"
+  },
+  "gold_modules": [
+   "requests.status_codes"
+  ],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "rich_3180": {
+  "repo": "rich",
+  "graph": "rich_e76f3c3ea78481342e21a7b3328075462ab69c2b",
+  "files": [
+   "rich/_wrap.py",
+   "rich/cells.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/_wrap.py": "rich._wrap",
+   "rich/cells.py": "rich.cells"
+  },
+  "gold_modules": [
+   "rich._wrap",
+   "rich.cells"
+  ],
+  "gold_nodes": [
+   "rich._wrap.divide_line",
+   "rich._wrap.words",
+   "rich.cells.chop_cells"
+  ],
+  "gold_node_rule": {
+   "rich._wrap.words": "removed",
+   "rich._wrap.divide_line": "removed",
+   "rich.cells.chop_cells": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3486": {
+  "repo": "rich",
+  "graph": "rich_d0de442c08df8793c5ff36d9ad322ca5c47fc38c",
+  "files": [
+   "rich/default_styles.py",
+   "rich/syntax.py",
+   "rich/traceback.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/syntax.py": "rich.syntax",
+   "rich/traceback.py": "rich.traceback"
+  },
+  "gold_modules": [
+   "rich.syntax",
+   "rich.traceback"
+  ],
+  "gold_nodes": [
+   "rich.syntax.Syntax._apply_stylized_ranges",
+   "rich.syntax.Syntax.stylize_range",
+   "rich.traceback.Traceback._render_stack",
+   "rich.traceback.Traceback.extract",
+   "rich.traceback.bar",
+   "rich.traceback.error"
+  ],
+  "gold_node_rule": {
+   "rich.traceback.Traceback.extract": "removed",
+   "rich.traceback.Traceback._render_stack": "context",
+   "rich.traceback.bar": "removed",
+   "rich.traceback.error": "removed",
+   "rich.syntax.Syntax.stylize_range": "removed",
+   "rich.syntax.Syntax._apply_stylized_ranges": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.traceback.Traceback.extract"
+  ]
+ },
+ "rich_3777": {
+  "repo": "rich",
+  "graph": "rich_49117ced6648a432d85951f72dce777038f6ce09",
+  "files": [
+   "rich/console.py",
+   "rich/diagnose.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/console.py": "rich.console",
+   "rich/diagnose.py": "rich.diagnose"
+  },
+  "gold_modules": [
+   "rich.console",
+   "rich.diagnose"
+  ],
+  "gold_nodes": [
+   "rich.console.Console.__init__",
+   "rich.diagnose.report"
+  ],
+  "gold_node_rule": {
+   "rich.diagnose.report": "context",
+   "rich.console.Console.__init__": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3468": {
+  "repo": "rich",
+  "graph": "rich_ae15db600976a7999d21653002f338d0761b180c",
+  "files": [
+   "rich/console.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/console.py": "rich.console"
+  },
+  "gold_modules": [
+   "rich.console"
+  ],
+  "gold_nodes": [
+   "rich.console.Console._check_buffer",
+   "rich.console.Console.render_lines",
+   "rich.console.Console.render_str"
+  ],
+  "gold_node_rule": {
+   "rich.console.Console.render_lines": "removed",
+   "rich.console.Console.render_str": "removed",
+   "rich.console.Console._check_buffer": "context"
+  },
+  "gold_node_ambiguous": [
+   "rich.console.Console._check_buffer"
+  ]
+ },
+ "rich_3782": {
+  "repo": "rich",
+  "graph": "rich_3b70db5a2997de191f7db3e422dbe4da35ca1c95",
+  "files": [
+   "rich/syntax.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/syntax.py": "rich.syntax"
+  },
+  "gold_modules": [
+   "rich.syntax"
+  ],
+  "gold_nodes": [
+   "rich.syntax.Syntax",
+   "rich.syntax.Syntax.__init__",
+   "rich.syntax.Syntax.__rich_console__",
+   "rich.syntax.Syntax.__rich_measure__",
+   "rich.syntax.Syntax._get_syntax",
+   "rich.syntax.Syntax.guess_lexer"
+  ],
+  "gold_node_rule": {
+   "rich.syntax.Syntax": "context",
+   "rich.syntax.Syntax.__init__": "removed",
+   "rich.syntax.Syntax.guess_lexer": "removed",
+   "rich.syntax.Syntax.__rich_measure__": "removed",
+   "rich.syntax.Syntax.__rich_console__": "removed",
+   "rich.syntax.Syntax._get_syntax": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3772": {
+  "repo": "rich",
+  "graph": "rich_2809954800af15b4027364cebf82390fe23dc194",
+  "files": [
+   "rich/traceback.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/traceback.py": "rich.traceback"
+  },
+  "gold_modules": [
+   "rich.traceback"
+  ],
+  "gold_nodes": [
+   "rich.traceback.Traceback.extract",
+   "rich.traceback.Traceback.from_exception",
+   "rich.traceback.Traceback.get_locals",
+   "rich.traceback.Traceback.safe_str"
+  ],
+  "gold_node_rule": {
+   "rich.traceback.Traceback.from_exception": "context",
+   "rich.traceback.Traceback.extract": "removed",
+   "rich.traceback.Traceback.safe_str": "context",
+   "rich.traceback.Traceback.get_locals": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.traceback.Traceback.extract",
+   "rich.traceback.Traceback.from_exception",
+   "rich.traceback.Traceback.get_locals"
+  ]
+ },
+ "rich_3296": {
+  "repo": "rich",
+  "graph": "rich_fde5d6eee3b0437eaecdcbf6f8b11aeab3a5d503",
+  "files": [
+   "rich/syntax.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/syntax.py": "rich.syntax"
+  },
+  "gold_modules": [
+   "rich.syntax"
+  ],
+  "gold_nodes": [
+   "rich.syntax.Syntax.__rich_console__"
+  ],
+  "gold_node_rule": {
+   "rich.syntax.Syntax.__rich_console__": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3675": {
+  "repo": "rich",
+  "graph": "rich_edc6b0a39b6df1c0e26d409bb5c5eda7149b2de6",
+  "files": [
+   "rich/console.py",
+   "rich/diagnose.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/console.py": "rich.console",
+   "rich/diagnose.py": "rich.diagnose"
+  },
+  "gold_modules": [
+   "rich.console",
+   "rich.diagnose"
+  ],
+  "gold_nodes": [
+   "rich.console.Console.__init__",
+   "rich.console.Console.is_terminal",
+   "rich.console.decorator",
+   "rich.diagnose.report"
+  ],
+  "gold_node_rule": {
+   "rich.diagnose.report": "removed",
+   "rich.console.decorator": "removed",
+   "rich.console.Console.__init__": "removed",
+   "rich.console.Console.is_terminal": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3676": {
+  "repo": "rich",
+  "graph": "rich_2b5d648b2c62960deb6439f4204ed8fa6eb3cf7b",
+  "files": [
+   "rich/default_styles.py",
+   "rich/traceback.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/traceback.py": "rich.traceback"
+  },
+  "gold_modules": [
+   "rich.traceback"
+  ],
+  "gold_nodes": [
+   "rich.traceback.Traceback.__rich_console__",
+   "rich.traceback.Traceback.extract",
+   "rich.traceback.Traceback.get_locals",
+   "rich.traceback.Traceback.safe_str"
+  ],
+  "gold_node_rule": {
+   "rich.traceback.Traceback.extract": "context",
+   "rich.traceback.Traceback.safe_str": "context",
+   "rich.traceback.Traceback.get_locals": "removed",
+   "rich.traceback.Traceback.__rich_console__": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3518": {
+  "repo": "rich",
+  "graph": "rich_5ba9cb56e68dcdf2db50c214d8f1412c8a50761b",
+  "files": [
+   "rich/table.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/table.py": "rich.table"
+  },
+  "gold_modules": [
+   "rich.table"
+  ],
+  "gold_nodes": [
+   "rich.table.Table.add_row"
+  ],
+  "gold_node_rule": {
+   "rich.table.Table.add_row": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3535": {
+  "repo": "rich",
+  "graph": "rich_0f2f51b872d14588de3a65968f5cdde6fb5694a3",
+  "files": [
+   "rich/cells.py",
+   "rich/segment.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/cells.py": "rich.cells",
+   "rich/segment.py": "rich.segment"
+  },
+  "gold_modules": [
+   "rich.cells",
+   "rich.segment"
+  ],
+  "gold_nodes": [
+   "rich.segment.Segment.split_cells"
+  ],
+  "gold_node_rule": {
+   "rich.segment.Segment.split_cells": "context"
+  },
+  "gold_node_ambiguous": [
+   "rich.segment.Segment.split_cells"
+  ]
+ },
+ "rich_3521": {
+  "repo": "rich",
+  "graph": "rich_66074922edabeac684434b4d87ee994fb97b0627",
+  "files": [
+   "rich/segment.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/segment.py": "rich.segment"
+  },
+  "gold_modules": [
+   "rich.segment"
+  ],
+  "gold_nodes": [
+   "rich.segment.Segment._split_cells"
+  ],
+  "gold_node_rule": {
+   "rich.segment.Segment._split_cells": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.segment.Segment._split_cells"
+  ]
+ },
+ "rich_3506": {
+  "repo": "rich",
+  "graph": "rich_4101991898ee7a09fe1706daca24af5e1e054862",
+  "files": [
+   "rich/segment.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/segment.py": "rich.segment"
+  },
+  "gold_modules": [
+   "rich.segment"
+  ],
+  "gold_nodes": [
+   "rich.segment.Segment._split_cells"
+  ],
+  "gold_node_rule": {
+   "rich.segment.Segment._split_cells": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3480": {
+  "repo": "rich",
+  "graph": "rich_9ec419154102acce7363e3958bec6c261864d7fb",
+  "files": [
+   "rich/text.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/text.py": "rich.text"
+  },
+  "gold_modules": [
+   "rich.text"
+  ],
+  "gold_nodes": [
+   "rich.text.Text.append_text"
+  ],
+  "gold_node_rule": {
+   "rich.text.Text.append_text": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.text.Text.append_text"
+  ]
+ },
+ "rich_3472": {
+  "repo": "rich",
+  "graph": "rich_b6f2f7aa5b27f612f391cd28212aff51ad0d42d1",
+  "files": [
+   "rich/pretty.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/pretty.py": "rich.pretty"
+  },
+  "gold_modules": [
+   "rich.pretty"
+  ],
+  "gold_nodes": [
+   "rich.pretty._traverse"
+  ],
+  "gold_node_rule": {
+   "rich.pretty._traverse": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3454": {
+  "repo": "rich",
+  "graph": "rich_e1e6d745f670ff3df6b8f47377c0a4006cb74066",
+  "files": [
+   "rich/highlighter.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/highlighter.py": "rich.highlighter"
+  },
+  "gold_modules": [
+   "rich.highlighter"
+  ],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "rich_3471": {
+  "repo": "rich",
+  "graph": "rich_e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf",
+  "files": [
+   "rich/text.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/text.py": "rich.text"
+  },
+  "gold_modules": [
+   "rich.text"
+  ],
+  "gold_nodes": [
+   "rich.text.Text.append_tokens"
+  ],
+  "gold_node_rule": {
+   "rich.text.Text.append_tokens": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3470": {
+  "repo": "rich",
+  "graph": "rich_0ba607dc080c9f102b5ae5346bcdb70d6e9c969d",
+  "files": [
+   "rich/console.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/console.py": "rich.console"
+  },
+  "gold_modules": [
+   "rich.console"
+  ],
+  "gold_nodes": [
+   "rich.console.Console._write_buffer"
+  ],
+  "gold_node_rule": {
+   "rich.console.Console._write_buffer": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3469": {
+  "repo": "rich",
+  "graph": "rich_c478588f3c228a4e86741a057c42b452d7bc6bce",
+  "files": [
+   "rich/markdown.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/markdown.py": "rich.markdown"
+  },
+  "gold_modules": [
+   "rich.markdown"
+  ],
+  "gold_nodes": [
+   "rich.markdown.Markdown.__rich_console__"
+  ],
+  "gold_node_rule": {
+   "rich.markdown.Markdown.__rich_console__": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3052": {
+  "repo": "rich",
+  "graph": "rich_7a168a27c5097805b3bafa495f35e3955004ff4a",
+  "files": [
+   "rich/prompt.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/prompt.py": "rich.prompt"
+  },
+  "gold_modules": [
+   "rich.prompt"
+  ],
+  "gold_nodes": [
+   "rich.prompt.PromptBase.__init__",
+   "rich.prompt.PromptBase.ask",
+   "rich.prompt.PromptBase.check_choice",
+   "rich.prompt.PromptBase.process_response"
+  ],
+  "gold_node_rule": {
+   "rich.prompt.PromptBase.__init__": "context",
+   "rich.prompt.PromptBase.ask": "context",
+   "rich.prompt.PromptBase.check_choice": "removed",
+   "rich.prompt.PromptBase.process_response": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.prompt.PromptBase.__init__",
+   "rich.prompt.PromptBase.ask"
+  ]
+ },
+ "rich_3278": {
+  "repo": "rich",
+  "graph": "rich_4c5d305bb902ce97011666ada19e48d0b27b49e1",
+  "files": [
+   "rich/ansi.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/ansi.py": "rich.ansi"
+  },
+  "gold_modules": [
+   "rich.ansi"
+  ],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "rich_2943": {
+  "repo": "rich",
+  "graph": "rich_610fd75c433c3dfcd9c296e8b91363979127b9fa",
+  "files": [
+   "rich/style.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/style.py": "rich.style"
+  },
+  "gold_modules": [
+   "rich.style"
+  ],
+  "gold_nodes": [
+   "rich.style.Style.clear_meta_and_links"
+  ],
+  "gold_node_rule": {
+   "rich.style.Style.clear_meta_and_links": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.style.Style.clear_meta_and_links"
+  ]
+ },
+ "rich_2725": {
+  "repo": "rich",
+  "graph": "rich_577def22dd83b999c5937cb2bf2ed49600943325",
+  "files": [
+   "rich/table.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/table.py": "rich.table"
+  },
+  "gold_modules": [
+   "rich.table"
+  ],
+  "gold_nodes": [
+   "rich.table.Table._render"
+  ],
+  "gold_node_rule": {
+   "rich.table.Table._render": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3105": {
+  "repo": "rich",
+  "graph": "rich_9f620dc50c0008c35e9f8493f198e6e593574a70",
+  "files": [
+   "rich/_export_format.py"
+  ],
+  "new_files": [],
+  "file_modules": {},
+  "gold_modules": [],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "rich_3130": {
+  "repo": "rich",
+  "graph": "rich_720800e6930d85ad027b1e9bd0cbb96b5e994ce3",
+  "files": [
+   "rich/markdown.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/markdown.py": "rich.markdown"
+  },
+  "gold_modules": [
+   "rich.markdown"
+  ],
+  "gold_nodes": [
+   "rich.markdown.TableDataElement.__init__",
+   "rich.markdown.TableDataElement.create",
+   "rich.markdown.TableDataElement.on_text"
+  ],
+  "gold_node_rule": {
+   "rich.markdown.TableDataElement.create": "removed",
+   "rich.markdown.TableDataElement.__init__": "removed",
+   "rich.markdown.TableDataElement.on_text": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3043": {
+  "repo": "rich",
+  "graph": "rich_8a616de8e25db3c93abaaa220c493d80878de69d",
+  "files": [
+   "rich/_export_format.py"
+  ],
+  "new_files": [],
+  "file_modules": {},
+  "gold_modules": [],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "rich_3067": {
+  "repo": "rich",
+  "graph": "rich_1ad6f73a4d1d3b40ac3f879feccfaad66412bd1d",
+  "files": [
+   "rich/highlighter.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/highlighter.py": "rich.highlighter"
+  },
+  "gold_modules": [
+   "rich.highlighter"
+  ],
+  "gold_nodes": [],
+  "gold_node_rule": {},
+  "gold_node_ambiguous": []
+ },
+ "rich_3006": {
+  "repo": "rich",
+  "graph": "rich_0c8bb032ad3b54a32fdb8a43f5ab457c8cd6dcb1",
+  "files": [
+   "rich/repr.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/repr.py": "rich.repr"
+  },
+  "gold_modules": [
+   "rich.repr"
+  ],
+  "gold_nodes": [
+   "rich.repr.auto_rich_repr"
+  ],
+  "gold_node_rule": {
+   "rich.repr.auto_rich_repr": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3064": {
+  "repo": "rich",
+  "graph": "rich_01b85ac116c4635b6ddb8b488be8254be6df2a84",
+  "files": [
+   "rich/markdown.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/markdown.py": "rich.markdown"
+  },
+  "gold_modules": [
+   "rich.markdown"
+  ],
+  "gold_nodes": [
+   "rich.markdown.TableElement.__rich_console__"
+  ],
+  "gold_node_rule": {
+   "rich.markdown.TableElement.__rich_console__": "removed"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3063": {
+  "repo": "rich",
+  "graph": "rich_368e8ad77c95a6bef8f9d332039091d1417296bc",
+  "files": [
+   "rich/markup.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/markup.py": "rich.markup"
+  },
+  "gold_modules": [
+   "rich.markup"
+  ],
+  "gold_nodes": [
+   "rich.markup.escape"
+  ],
+  "gold_node_rule": {
+   "rich.markup.escape": "context"
+  },
+  "gold_node_ambiguous": []
+ },
+ "rich_3061": {
+  "repo": "rich",
+  "graph": "rich_aca9467ec6a482b3bed1ba7d2e3de72271c5f817",
+  "files": [
+   "rich/text.py"
+  ],
+  "new_files": [],
+  "file_modules": {
+   "rich/text.py": "rich.text"
+  },
+  "gold_modules": [
+   "rich.text"
+  ],
+  "gold_nodes": [
+   "rich.text.Text.__init__",
+   "rich.text.Text.__rich_console__",
+   "rich.text.Text.append",
+   "rich.text.Text.append_text",
+   "rich.text.Text.append_tokens",
+   "rich.text.Text.assemble",
+   "rich.text.Text.expand_tabs",
+   "rich.text.Text.from_ansi",
+   "rich.text.Text.highlight_regex"
+  ],
+  "gold_node_rule": {
+   "rich.text.Text.__init__": "removed",
+   "rich.text.Text.from_ansi": "removed",
+   "rich.text.Text.assemble": "removed",
+   "rich.text.Text.highlight_regex": "context",
+   "rich.text.Text.__rich_console__": "removed",
+   "rich.text.Text.expand_tabs": "removed",
+   "rich.text.Text.append": "removed",
+   "rich.text.Text.append_text": "removed",
+   "rich.text.Text.append_tokens": "removed"
+  },
+  "gold_node_ambiguous": [
+   "rich.text.Text.__init__",
+   "rich.text.Text.append",
+   "rich.text.Text.append_text",
+   "rich.text.Text.append_tokens",
+   "rich.text.Text.assemble",
+   "rich.text.Text.expand_tabs",
+   "rich.text.Text.from_ansi"
+  ]
+ }
+}
