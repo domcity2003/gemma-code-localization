@@ -4,6 +4,8 @@ When a coding agent gets a GitHub issue, its first job is to find the files wort
 
 **Text retrieval delivered the largest gain.** In the held-out study, adding bge-small to BM25 raised file Hit@5 from 68.5% to 82.3% (95% CI for the gain: 6 to 22 percentage points). Adding any tested graph signal to that text baseline moved Hit@5 by −1.6 to +0.8 percentage points. The study measured localization. The patch solve-rate impact of the stronger retrieval remains untested.
 
+**Competition result:** silver medal in the Google Gemma 4 Developer Agent Competition on Kaggle: rank 326 of 7,142 teams (top 4.6%), private leaderboard score 0.17. The competition ended 2026-12-02.
+
 [Run the offline scorer](#try-the-scorer) · [Inspect the benchmark table](results/main_table.csv) · [Read the graph audit](#why-the-graph-tools-fall-short)
 
 ![File and function Hit@5 by retrieval method, with 95% bootstrap intervals](results/fig1_hit5.png)
@@ -75,12 +77,14 @@ The agent is a patch-writing loop in a sandbox with a shell and, in the first ve
 | V2 | rebuilt copy of the baseline bundle | within noise of baseline |
 | V3 | unchanged copy of a budget-aware public bundle | within noise |
 | V4 | `include_thoughts: false`, `max_output_tokens: 6144` | no score: the run exceeded 12 hours, probably a tool-parser stall triggered by the array-argument graph tool |
-| V5 | graph tools removed (informed by the audit) | in the same band as the others |
-| V6 | V5 with an earlier edit deadline (first edit by call 8, cap 22 tool calls) | 20/40 vs 17/40 solved locally, 12% faster per task |
+| V5 | graph tools removed (informed by the audit) | 0.18 public, 0.17 private |
+| V6 | V5 with an earlier edit deadline (first edit by call 8, cap 22 tool calls) | 20/40 vs 17/40 solved locally, 12% faster per task; 0.15 public, 0.17 private |
 
 Two things came out of this. First, **a prompt overflowed the context**: since the harness change, `include_thoughts: true` carried every step's reasoning forward, prompts overflowed the 32k window, and the harness then recorded an empty patch for about 30% of tasks in one local run of the V3 bundle. Second, **single-run scores could not rank these versions.** Bundles of this family scored 0.15 to 0.18 on a held-out set across reruns, and one task is worth about 1.7 points, so a +2-task change needs roughly 30 runs per arm to resolve.
 
 I therefore built a local A/B harness that runs two agent bundles on the same 40 tasks in a sandbox where gold patches pass on 127 of 129 tasks. Run 1 (`agent/run1_agent_eval.csv`): the edit-early arm solved 20 of 40 against 17, won 3 tasks and lost none, took 224 s per task against 255, and left 3 empty patches against 5. That is a 3-0 split on one seed (sign test p = 0.25), so I read the speed gain as the solid result and the solve-rate gain as suggestive. On 40 tasks, near-identical configurations differ by up to about 4 tasks. A second run, testing temperature 1.0 and an earlier edit deadline, was started but its results are not recorded here.
+
+On the final private leaderboard V5 and V6 both scored 0.17, which placed 326th of 7,142 (silver). The public rank had been about 832nd. The jump came from the private split: the board was tightly tied (first place 0.34, then 0.22 for second to fourth, and 0.20 shared by 37 teams), so many teams with lucky public draws fell back while these steadier versions held.
 
 ## Repository
 
