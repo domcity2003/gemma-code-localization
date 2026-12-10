@@ -4,7 +4,7 @@ When a coding agent gets a GitHub issue, its first job is to find the files wort
 
 **Text retrieval delivered the largest gain.** In the held-out study, adding bge-small to BM25 raised file Hit@5 from 68.5% to 82.3% (95% CI for the gain: 6 to 22 percentage points). Adding any tested graph signal to that text baseline moved Hit@5 by −1.6 to +0.8 percentage points. The study measured localization. The patch solve-rate impact of the stronger retrieval remains untested.
 
-**Competition result:** silver medal in the Google Gemma 4 Developer Agent Competition on Kaggle: rank 326 of 7,142 teams (top 4.6%), private leaderboard score 0.17. The competition ended 2026-12-02.
+**Kaggle silver · 326th of 7,142 teams (top 4.6%)** in the Google Gemma 4 Developer Agent Competition, with a final score of 0.17. [Competition leaderboard](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard)
 
 [Run the offline scorer](#try-the-scorer) · [Inspect the benchmark table](results/main_table.csv) · [Read the graph audit](#why-the-graph-tools-fall-short)
 
@@ -84,7 +84,7 @@ Two things came out of this. First, **a prompt overflowed the context**: since t
 
 I therefore built a local A/B harness that runs two agent bundles on the same 40 tasks in a sandbox where gold patches pass on 127 of 129 tasks. Run 1 (`agent/run1_agent_eval.csv`): the edit-early arm solved 20 of 40 against 17, won 3 tasks and lost none, took 224 s per task against 255, and left 3 empty patches against 5. That is a 3-0 split on one seed (sign test p = 0.25), so I read the speed gain as the solid result and the solve-rate gain as suggestive. On 40 tasks, near-identical configurations differ by up to about 4 tasks. A second run, testing temperature 1.0 and an earlier edit deadline, was started but its results are not recorded here.
 
-On the final private leaderboard V5 and V6 both scored 0.17, which placed 326th of 7,142 (silver). The public rank had been about 832nd. The jump came from the private split: the board was tightly tied (first place 0.34, then 0.22 for second to fourth, and 0.20 shared by 37 teams), so many teams with lucky public draws fell back while these steadier versions held.
+V5 and V6 tied at 0.17 on the final private split, so the official result gave no score advantage to the earlier edit deadline. The 12% speed gain came from the paired local run.
 
 ## Repository
 
